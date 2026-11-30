@@ -226,6 +226,122 @@
     <img width="49%" src="./assets/lore-panel-4.svg" alt="Reel IV — Human-Centric Intuition &amp; Tactile UI Motion" />
   </p>
 
+  <!-- ====================================================================== -->
+  <!-- SECTION 06 · FLAGSHIP SYSTEMS & PRODUCTION CASE STUDIES (PLATE VI)     -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-06-case-studies.svg" alt="06 — Flagship Systems &amp; Production Case Studies" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ?tab=repositories">
+      <img src="./assets/ubel-case-studies-1.svg" alt="Flagship Systems Case Studies Volume I &amp; Full-Frame Plate VI Übel" width="100%" />
+    </a>
+  </p>
+
+  <!-- REEL V · ÄUSSERST SALUTE (Frosted Chronicle Left + Animated Übel Salute Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/lore-panel-5.svg" alt="Reel V — Execution Without Hesitation" />
+    <img width="49%" src="./assets/ubel-salute-anim.gif" alt="Reel V — Übel First-Class Exam Salute" />
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 07 · APPLIED POLYGLOT ENGINES & INTERFACE CRAFT (PLATE VII)    -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-07-polyglot-works.svg" alt="07 — Applied Polyglot Engines &amp; Interface Craft" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ?tab=repositories">
+      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Emerald Clearing" width="100%" />
+    </a>
+  </p>
+
+  <!-- REEL VI · STILLE CONTAINMENT (Animated Übel Stille Orb Left + Frosted Chronicle Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/ubel-stille-orb.gif" alt="Reel VI — Übel Spinning Captured Stille Orb" />
+    <img width="49%" src="./assets/lore-panel-6.svg" alt="Reel VI — Stille Containment &amp; Edge State Encapsulation" />
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 08 · FIRST-CLASS ARCANIST CODEX — ÜBEL'S FOUR LAWS (VIII & IX) -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-08-ubel-codex.svg" alt="08 — First-Class Arcanist Codex: Übel's Four Laws" width="100%" />
+  </p>
+
+  <p align="center">
+    <img src="./assets/ubel-codex-bento.svg" alt="Übel First-Class Arcanist Codex with Full-Frame Plates VIII &amp; IX" width="100%" />
+  </p>
+
+  <!-- REEL VII · GOLDEN SORGANEIL (Frosted Chronicle Left + Animated Übel Sorganeil Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/lore-panel-7.svg" alt="Reel VII — Golden Sorganeil Total Schema Lock-On" />
+    <img width="49%" src="./assets/ubel-sorganeil-bind.gif" alt="Reel VII — Übel Casting Golden Sorganeil Binding Rings" />
+  </p>
+
+  <!-- REEL VIII · SPIEGEL CAVERN DUEL (Animated Übel Cavern Stance Left + Frosted Chronicle Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/ubel-dungeon-stance.gif" alt="Reel VIII — Übel King's Tomb Cavern Duel Stance" />
+    <img width="49%" src="./assets/lore-panel-8.svg" alt="Reel VIII — Spiegel Mirror Trial &amp; Adversarial CI Testing" />
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 09 · ARCANIST WORKBENCH & AUTOMATED CI PIPELINE (PLATE X)      -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-09-workbench.svg" alt="09 — The Arcanist's Workbench &amp; Automated CI Pipeline" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ/FitzzXYZ/actions">
+      <img src="./assets/ubel-workbench-pipeline.svg" alt="Arcanist Workbench &amp; 5-Stage Automated CI Pipeline with Full-Frame Plate X Übel" width="100%" />
+    </a>
+  </p>
+
+  <!-- REEL IX · TWILIGHT FIREFLIES (Frosted Chronicle Left + Animated Übel Twilight Turn Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/lore-panel-9.svg" alt="Reel IX — Quiet Background Daemons &amp; 15-Minute Auto-Sync" />
+    <img width="49%" src="./assets/ubel-twilight-turn.gif" alt="Reel IX — Übel Turning Under Twilight Mana Fireflies" />
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 10 · ÜBEL VISUAL MONOGRAPH & DESIGN TOKENS (PLATES XI & XII)   -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-10-gallery.svg" alt="10 — Übel Visual Monograph &amp; Design System Tokens" width="100%" />
+  </p>
+
+  <p align="center">
+    <img src="./assets/ubel-monograph-gallery.svg" alt="Übel Visual Monograph Gallery with Full-Frame Plates XI &amp; XII" width="100%" />
+  </p>
+
+  <!-- REEL X · UNSHAKEN IN THE RAIN (Animated Übel Rain Stride Left + Frosted Chronicle Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/ubel-rain-walk.gif" alt="Reel X — Übel Walking Unshaken Through the Rain" />
+    <img width="49%" src="./assets/lore-panel-10.svg" alt="Reel X — Resilience &amp; Graceful Fallbacks Under Real Load" />
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 11 · NORTHWARD ROADMAP & GUILD DISPATCH (PLATE XIII)           -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-11-dispatch.svg" alt="11 — Northward Roadmap &amp; Guild Collaboration Dispatch" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
+      <img src="./assets/ubel-guild-dispatch.svg" alt="Northward Roadmap &amp; Guild Collaboration Dispatch with Full-Frame Plate XIII Übel" width="100%" />
+    </a>
+  </p>
+
   <!-- COLOPHON & CONTINENTAL SEAL -->
   <p align="center">
     <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
