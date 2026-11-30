@@ -256,7 +256,7 @@
 
   <p align="center">
     <a href="https://github.com/FitzzXYZ?tab=repositories">
-      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Cavern Duelist" width="100%" />
+      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Golden Ribbons" width="100%" />
     </a>
   </p>
 
