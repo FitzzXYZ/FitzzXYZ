@@ -236,14 +236,14 @@
 
   <p align="center">
     <a href="https://github.com/FitzzXYZ?tab=repositories">
-      <img src="./assets/ubel-case-studies-1.svg" alt="Flagship Systems Case Studies Volume I &amp; Full-Frame Plate VI Übel" width="100%" />
+      <img src="./assets/ubel-case-studies-1.svg" alt="Flagship Systems Case Studies Volume I &amp; Full-Frame Plate VI Übel Nocturne" width="100%" />
     </a>
   </p>
 
-  <!-- REEL V · ÄUSSERST SALUTE (Frosted Chronicle Left + Animated Übel Salute Right) -->
+  <!-- REEL V · CALM SALUTE CINEMAGRAPH (Frosted Chronicle Left + Calm Tripod Reel Right) -->
   <p align="center">
     <img width="49%" src="./assets/lore-panel-5.svg" alt="Reel V — Execution Without Hesitation" />
-    <img width="49%" src="./assets/ubel-salute-anim.gif" alt="Reel V — Übel First-Class Exam Salute" />
+    <img width="49%" src="./assets/ubel-calm-salute.gif" alt="Reel V — Übel Calm Salute Cinemagraph" />
   </p>
 
   <!-- ====================================================================== -->
@@ -256,14 +256,14 @@
 
   <p align="center">
     <a href="https://github.com/FitzzXYZ?tab=repositories">
-      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Emerald Clearing" width="100%" />
+      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Cavern Duelist" width="100%" />
     </a>
   </p>
 
-  <!-- REEL VI · STILLE CONTAINMENT (Animated Übel Stille Orb Left + Frosted Chronicle Right) -->
+  <!-- REEL VI · QUIET FOCUS CINEMAGRAPH (Calm Tripod Reel Left + Frosted Chronicle Right) -->
   <p align="center">
-    <img width="49%" src="./assets/ubel-stille-orb.gif" alt="Reel VI — Übel Spinning Captured Stille Orb" />
-    <img width="49%" src="./assets/lore-panel-6.svg" alt="Reel VI — Stille Containment &amp; Edge State Encapsulation" />
+    <img width="49%" src="./assets/ubel-calm-gaze.gif" alt="Reel VI — Übel Quiet Focus Cinemagraph" />
+    <img width="49%" src="./assets/lore-panel-6.svg" alt="Reel VI — Unblinking Precision &amp; Clean Observability" />
   </p>
 
   <!-- ====================================================================== -->
@@ -275,19 +275,13 @@
   </p>
 
   <p align="center">
-    <img src="./assets/ubel-codex-bento.svg" alt="Übel First-Class Arcanist Codex with Full-Frame Plates VIII &amp; IX" width="100%" />
+    <img src="./assets/ubel-codex-bento.svg" alt="Übel First-Class Arcanist Codex with Full-Frame 2D Anime Plates VIII &amp; IX" width="100%" />
   </p>
 
-  <!-- REEL VII · GOLDEN SORGANEIL (Frosted Chronicle Left + Animated Übel Sorganeil Right) -->
+  <!-- REEL VII · STILL SORGANEIL CINEMAGRAPH (Frosted Chronicle Left + Calm Tripod Halo Right) -->
   <p align="center">
-    <img width="49%" src="./assets/lore-panel-7.svg" alt="Reel VII — Golden Sorganeil Total Schema Lock-On" />
-    <img width="49%" src="./assets/ubel-sorganeil-bind.gif" alt="Reel VII — Übel Casting Golden Sorganeil Binding Rings" />
-  </p>
-
-  <!-- REEL VIII · SPIEGEL CAVERN DUEL (Animated Übel Cavern Stance Left + Frosted Chronicle Right) -->
-  <p align="center">
-    <img width="49%" src="./assets/ubel-dungeon-stance.gif" alt="Reel VIII — Übel King's Tomb Cavern Duel Stance" />
-    <img width="49%" src="./assets/lore-panel-8.svg" alt="Reel VIII — Spiegel Mirror Trial &amp; Adversarial CI Testing" />
+    <img width="49%" src="./assets/lore-panel-7.svg" alt="Reel VII — Still Sorganeil Total Schema Lock-On" />
+    <img width="49%" src="./assets/ubel-calm-halo.gif" alt="Reel VII — Übel Still Golden Halo Cinemagraph" />
   </p>
 
   <!-- ====================================================================== -->
@@ -300,14 +294,14 @@
 
   <p align="center">
     <a href="https://github.com/FitzzXYZ/FitzzXYZ/actions">
-      <img src="./assets/ubel-workbench-pipeline.svg" alt="Arcanist Workbench &amp; 5-Stage Automated CI Pipeline with Full-Frame Plate X Übel" width="100%" />
+      <img src="./assets/ubel-workbench-pipeline.svg" alt="Arcanist Workbench &amp; 5-Stage Automated CI Pipeline with Full-Frame Plate X Übel Golden Halberd" width="100%" />
     </a>
   </p>
 
-  <!-- REEL IX · TWILIGHT FIREFLIES (Frosted Chronicle Left + Animated Übel Twilight Turn Right) -->
+  <!-- REEL VIII · NOCTURNE REPOSE CINEMAGRAPH (Calm Tripod Reel Left + Frosted Chronicle Right) -->
   <p align="center">
-    <img width="49%" src="./assets/lore-panel-9.svg" alt="Reel IX — Quiet Background Daemons &amp; 15-Minute Auto-Sync" />
-    <img width="49%" src="./assets/ubel-twilight-turn.gif" alt="Reel IX — Übel Turning Under Twilight Mana Fireflies" />
+    <img width="49%" src="./assets/ubel-calm-repose.gif" alt="Reel VIII — Übel Nocturne Repose Cinemagraph" />
+    <img width="49%" src="./assets/lore-panel-8.svg" alt="Reel VIII — Quiet Background Daemons &amp; 15-Minute Auto-Sync" />
   </p>
 
   <!-- ====================================================================== -->
@@ -319,13 +313,7 @@
   </p>
 
   <p align="center">
-    <img src="./assets/ubel-monograph-gallery.svg" alt="Übel Visual Monograph Gallery with Full-Frame Plates XI &amp; XII" width="100%" />
-  </p>
-
-  <!-- REEL X · UNSHAKEN IN THE RAIN (Animated Übel Rain Stride Left + Frosted Chronicle Right) -->
-  <p align="center">
-    <img width="49%" src="./assets/ubel-rain-walk.gif" alt="Reel X — Übel Walking Unshaken Through the Rain" />
-    <img width="49%" src="./assets/lore-panel-10.svg" alt="Reel X — Resilience &amp; Graceful Fallbacks Under Real Load" />
+    <img src="./assets/ubel-monograph-gallery.svg" alt="Übel Visual Monograph Gallery with Full-Frame Plates XI Ruins Bridge &amp; XII Aureole Road" width="100%" />
   </p>
 
   <!-- ====================================================================== -->
@@ -338,7 +326,7 @@
 
   <p align="center">
     <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
-      <img src="./assets/ubel-guild-dispatch.svg" alt="Northward Roadmap &amp; Guild Collaboration Dispatch with Full-Frame Plate XIII Übel" width="100%" />
+      <img src="./assets/ubel-guild-dispatch.svg" alt="Northward Roadmap &amp; Guild Collaboration Dispatch with Full-Frame Plate XIII Übel Obsidian Repose" width="100%" />
     </a>
   </p>
 
