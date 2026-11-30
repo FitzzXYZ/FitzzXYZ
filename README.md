@@ -100,9 +100,9 @@
     </a>
   </p>
 
-  <!-- COLLAPSIBLE FIRST-CLASS GRIMOIRE ARCHIVE (Keeps Main Scroll Sleek While Preserving Every Lore Card) -->
+  <!-- COLLAPSIBLE FIRST-CLASS GRIMOIRE COMPENDIUM (Static RPG Sheets & Cartography) -->
   <details>
-    <summary><strong>Open First-Class Exam Archive — Boss HUD, Adventurer Sheet, Relics, Journey Map &amp; Lore Chronicles</strong></summary>
+    <summary><strong>Open First-Class Exam Compendium — Boss HUD, Exam Seal, Adventurer Sheet, Relics, Study &amp; Journey Map</strong></summary>
     <br />
     <p align="center">
       <a href="https://fitzzxyz.vercel.app/api/game?act=reelseiden">
@@ -130,17 +130,6 @@
     </p>
     <p align="center">
       <img src="./assets/frieren-journey-map.svg" alt="Cartographic Route — The Road to Aureole (Central Lands to Ende)" width="100%" />
-    </p>
-    <p align="center">
-      <img src="./assets/frieren-ost-player.svg" alt="Zoltraak &amp; Reelseiden — Evan Call (Sousou no Frieren Original Soundtrack)" width="100%" />
-    </p>
-    <p align="center">
-      <img width="49%" src="./assets/lore-panel-1.svg" alt="Chronicle I — The Art of Visualization" />
-      <img width="49%" src="./assets/ubel-forest-magic.gif" alt="Übel — First-Class Mage Exam Forest Scene" />
-    </p>
-    <p align="center">
-      <img width="49%" src="./assets/ubel-scissors-lore.gif" alt="Übel — Reelseiden Tailor's Shears Visualization" />
-      <img width="49%" src="./assets/lore-panel-2.svg" alt="Chronicle II — Reelseiden &amp; The Tailor's Shears" />
     </p>
   </details>
 
@@ -188,11 +177,11 @@
   </p>
 
   <!-- ====================================================================== -->
-  <!-- SECTION 04 · AUREOLE EPILOGUE (PLATE V), ANIMATED CODA & COLOPHON      -->
+  <!-- SECTION 04 · ROAD TO AUREOLE EPILOGUE (PLATE V HORIZON SPREAD)         -->
   <!-- ====================================================================== -->
 
   <p align="center">
-    <img src="./assets/sec-04-monograph.svg" alt="04 — Aureole Epilogue &amp; Animated Coda" width="100%" />
+    <img src="./assets/sec-04-monograph.svg" alt="04 — Road to Aureole Epilogue" width="100%" />
   </p>
 
   <!-- GRAND FINALE AUREOLE SPREAD — PLATE V ÜBEL HORIZON & EXPEDITION CONSTELLATION -->
@@ -200,10 +189,41 @@
     <img src="./assets/frieren-aureole-finale.svg" alt="Road to Aureole Grand Finale — Plate V Übel Horizon &amp; Animated Expedition Constellation" width="100%" />
   </p>
 
-  <!-- NOCTURNE & EMPATHY — ANIMATED CODA -->
+  <!-- ====================================================================== -->
+  <!-- SECTION 05 · ANIMATED GRIMOIRE CINEMA & SPELLCRAFT REELS (ALL 4 REELS) -->
+  <!-- ====================================================================== -->
+
   <p align="center">
-    <img width="49%" src="./assets/ubel-nocturne-anim.gif" alt="Übel — Nocturne Gaze" />
-    <img width="49%" src="./assets/ubel-smirk.gif" alt="Übel — Signature Smirk" />
+    <img src="./assets/sec-05-cinema.svg" alt="05 — Animated Grimoire Cinema &amp; Spellcraft Reels" width="100%" />
+  </p>
+
+  <!-- EVAN CALL OST EQUALIZER & 4-REEL MOTION INDEX -->
+  <p align="center">
+    <img src="./assets/frieren-ost-player.svg" alt="Zoltraak &amp; Reelseiden — Evan Call OST Resonance &amp; 4-Reel Motion Index" width="100%" />
+  </p>
+
+  <!-- REEL I · FIRST-CLASS FOREST EXAM (Frosted Chronicle Left + Animated Reel Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/lore-panel-1.svg" alt="Reel I — The Art of Visualization (Forest Exam Chronicle)" />
+    <img width="49%" src="./assets/ubel-forest-magic.gif" alt="Reel I — Übel First-Class Mage Exam Forest Magic" />
+  </p>
+
+  <!-- REEL II · REELSEIDEN TAILOR'S SHEARS (Animated Reel Left + Frosted Chronicle Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/ubel-scissors-lore.gif" alt="Reel II — Übel Reelseiden Tailor's Shears Visualization" />
+    <img width="49%" src="./assets/lore-panel-2.svg" alt="Reel II — The Tailor's Shears &amp; Clean Architecture" />
+  </p>
+
+  <!-- REEL III · SORGANEIL NOCTURNE GAZE (Frosted Chronicle Left + Animated Reel Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/lore-panel-3.svg" alt="Reel III — Sorganeil Nocturne Line of Sight &amp; Live Observability" />
+    <img width="49%" src="./assets/ubel-nocturne-anim.gif" alt="Reel III — Übel Nocturne Gaze" />
+  </p>
+
+  <!-- REEL IV · INTUITIVE EMPATHY & SIGNATURE SMIRK (Animated Reel Left + Frosted Chronicle Right) -->
+  <p align="center">
+    <img width="49%" src="./assets/ubel-smirk.gif" alt="Reel IV — Übel Signature Smirk &amp; Empathy" />
+    <img width="49%" src="./assets/lore-panel-4.svg" alt="Reel IV — Human-Centric Intuition &amp; Tactile UI Motion" />
   </p>
 
   <!-- COLOPHON & CONTINENTAL SEAL -->
