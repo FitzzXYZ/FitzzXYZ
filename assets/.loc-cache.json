@@ -48,18 +48,19 @@
       "source": "local"
     },
     "fitzzxyz/tugas-kuliah-spk": {
-      "files": 32,
+      "files": 34,
       "langs": {
         "CSS": 2381,
+        "DOS Batch": 8,
         "HTML": 33,
         "JSX": 4292,
-        "JavaScript": 1101,
+        "JavaScript": 1251,
         "Python": 728,
         "Rust": 671
       },
-      "lines": 9206,
-      "pushed_at": "2026-11-25T04:48:39Z",
-      "source": "local"
+      "lines": 9364,
+      "pushed_at": "2026-12-01T08:58:16Z",
+      "source": "github-public"
     },
     "fitzzxyz/tugas-rpl-fix": {
       "files": 50,
@@ -117,6 +118,6 @@
       "source": "local"
     }
   },
-  "updated_at": "2026-12-01T07:20:44+07:00",
+  "updated_at": "2026-12-01T23:20:20+07:00",
   "version": 1
 }
