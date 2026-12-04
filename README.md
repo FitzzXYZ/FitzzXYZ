@@ -151,7 +151,7 @@
   <!-- TOTAL KODE YANG SUDAH SAYA TULIS (Auto-Updated on Every Commit & Every 15 Min) -->
   <p align="center">
     <a href="https://github.com/FitzzXYZ?tab=repositories">
-      <img src="./assets/frieren-total-loc.svg" alt="Total Kode yang Sudah Saya Tulis — 127.648 baris kode (646 file · 9 repo · 14 bahasa)" width="100%" />
+      <img src="./assets/frieren-total-loc.svg" alt="Total Kode yang Sudah Saya Tulis — 132.813 baris kode (655 file · 9 repo · 14 bahasa)" width="100%" />
     </a>
   </p>
 
@@ -256,7 +256,7 @@
 
   <p align="center">
     <a href="https://github.com/FitzzXYZ?tab=repositories">
-      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Golden Ribbons" width="100%" />
+      <img src="./assets/ubel-case-studies-2.svg" alt="Applied Polyglot Systems Volume II &amp; Full-Frame Plate VII Übel Prism Gaze" width="100%" />
     </a>
   </p>
 
@@ -275,7 +275,7 @@
   </p>
 
   <p align="center">
-    <img src="./assets/ubel-codex-bento.svg" alt="Übel First-Class Arcanist Codex with Full-Frame 2D Anime Plates VIII &amp; IX" width="100%" />
+    <img src="./assets/ubel-codex-bento.svg" alt="Übel First-Class Arcanist Codex with Full-Frame Plates VIII Editorial Poster &amp; IX Crimson Stare" width="100%" />
   </p>
 
   <!-- REEL VII · STILL SORGANEIL CINEMAGRAPH (Frosted Chronicle Left + Calm Tripod Halo Right) -->
@@ -328,6 +328,68 @@
     <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
       <img src="./assets/ubel-guild-dispatch.svg" alt="Northward Roadmap &amp; Guild Collaboration Dispatch with Full-Frame Plate XIII Übel Obsidian Repose" width="100%" />
     </a>
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 12 · 3D WEBGL, MOTION & INTERACTIVE UI STUDIO (PLATE XIV)      -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-12-3d-webgl.svg" alt="12 — Interactive 3D WebGL, Motion &amp; UI Studio" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ?tab=repositories">
+      <img src="./assets/ubel-portfolio-3d-studio.svg" alt="Portfolio Chapter I — RS UNIMUS 3D, Hafiz 3D Folio &amp; FitzzXYZ with Plate XIV Übel Studio" width="100%" />
+    </a>
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 13 · COMMERCE, ERP & DECISION SYSTEMS (PLATES XV & XVI)        -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-13-commerce-systems.svg" alt="13 — Production Commerce, ERP &amp; Decision Engines" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ?tab=repositories">
+      <img src="./assets/ubel-portfolio-commerce.svg" alt="Portfolio Chapter II — Pasar Lokal Pintar, Arunika POS, RPL-Web &amp; SPK with Plates XV &amp; XVI Übel" width="100%" />
+    </a>
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 14 · COMPLETE 9-REPO PORTFOLIO INDEX (PLATE XVII)              -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-14-portfolio-matrix.svg" alt="14 — Complete Verified 9-Repository Portfolio Index" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ?tab=repositories">
+      <img src="./assets/ubel-portfolio-directory.svg" alt="Portfolio Chapter III — Complete Verified 9-Repository Matrix with Plate XVII Übel" width="100%" />
+    </a>
+  </p>
+
+  <!-- ====================================================================== -->
+  <!-- SECTION 15 · ENGINEERING CAPABILITIES & PUBLIC PORTFOLIO LINKS         -->
+  <!-- ====================================================================== -->
+
+  <p align="center">
+    <img src="./assets/sec-15-portfolio-services.svg" alt="15 — Engineering Capabilities &amp; Public Portfolio Links" width="100%" />
+  </p>
+
+  <p align="center">
+    <img src="./assets/ubel-services-console.svg" alt="Portfolio Chapter IV — Engineering Capabilities &amp; Service Pillars" width="100%" />
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/FitzzXYZ/FitzzXYZ"><img height="34" src="./assets/btn-port-fitzzxyz.svg" alt="Repository: FitzzXYZ" /></a>&nbsp;
+    <a href="https://github.com/FitzzXYZ/TUGAS-RPL-FIX"><img height="34" src="./assets/btn-port-rpl.svg" alt="Repository: TUGAS-RPL-FIX" /></a>&nbsp;
+    <a href="https://github.com/FitzzXYZ/Tugas-Kuliah-SPK"><img height="34" src="./assets/btn-port-spk.svg" alt="Repository: Tugas-Kuliah-SPK" /></a>&nbsp;
+    <a href="https://github.com/FitzzXYZ/WEB-Gondrong-Rental"><img height="34" src="./assets/btn-port-rental.svg" alt="Repository: WEB-Gondrong-Rental" /></a>&nbsp;
+    <a href="https://fitzzxyz.vercel.app/api/game?act=reelseiden"><img height="34" src="./assets/btn-port-arena.svg" alt="Live Demo: Arcane Trial Console" /></a>
   </p>
 
   <!-- COLOPHON & CONTINENTAL SEAL -->

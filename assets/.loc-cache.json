@@ -10,7 +10,8 @@
         "TypeScript": 2197
       },
       "lines": 4995,
-      "source": "ci-checkout"
+      "pushed_at": "2026-12-03T16:19:26Z",
+      "source": "local"
     },
     "fitzzxyz/lomba-ui-ux": {
       "files": 36,
@@ -60,7 +61,7 @@
       },
       "lines": 9364,
       "pushed_at": "2026-12-01T08:58:16Z",
-      "source": "github-public"
+      "source": "local"
     },
     "fitzzxyz/tugas-rpl-fix": {
       "files": 50,
@@ -90,14 +91,15 @@
       "source": "local"
     },
     "noname-lastman/nggktaumaukemana": {
-      "files": 160,
+      "files": 169,
       "langs": {
-        "CSS": 467,
-        "Go": 2743,
+        "Bourne Shell": 138,
+        "CSS": 668,
+        "Go": 3487,
         "JavaScript": 14,
-        "TypeScript": 44595
+        "TypeScript": 48677
       },
-      "lines": 47819,
+      "lines": 52984,
       "source": "local"
     },
     "noname-lastman/sistem-kasir-arunika": {
@@ -118,6 +120,6 @@
       "source": "local"
     }
   },
-  "updated_at": "2026-12-03T23:19:22+07:00",
+  "updated_at": "2026-12-04T15:03:30+07:00",
   "version": 1
 }
