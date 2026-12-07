@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 34" width="190" height="34" role="img" aria-label="WEB-Gondrong-Rental">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B191B" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#141628" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#070612" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#130D26" stop-opacity="0.94"/>
     </linearGradient>
   </defs>
-  <rect x="0.7" y="0.7" width="188.6" height="32.6" rx="10" fill="url(#bg)" stroke="#7DA8E6" stroke-opacity="0.58" stroke-width="1.1"/>
-  <circle cx="13" cy="17" r="3.2" fill="#7DA8E6"/>
+  <rect x="0.7" y="0.7" width="188.6" height="32.6" rx="10" fill="url(#bg)" stroke="#C4B5FD" stroke-opacity="0.62" stroke-width="1.1"/>
+  <circle cx="13" cy="17" r="3.2" fill="#C4B5FD"/>
   <text x="101.0" y="20.6" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.4" font-weight="700" fill="#F4F2EA">WEB-Gondrong-Rental</text>
 </svg>

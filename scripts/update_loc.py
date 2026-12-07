@@ -614,45 +614,45 @@ def build_loc_svg(data: dict) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="100%" height="100%">
   <defs>
     <linearGradient id="loc_outer_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091314"/>
-      <stop offset="50%" stop-color="#0F1C1B"/>
-      <stop offset="100%" stop-color="#171426"/>
+      <stop offset="0%" stop-color="#04040A"/>
+      <stop offset="52%" stop-color="#090716"/>
+      <stop offset="100%" stop-color="#120B26"/>
     </linearGradient>
     <radialGradient id="loc_orb1" cx="14%" cy="14%" r="48%">
-      <stop offset="0%" stop-color="#45D496" stop-opacity="0.24"/>
-      <stop offset="55%" stop-color="#45D496" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#45D496" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7F3AED" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#7F3AED" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7F3AED" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="loc_orb2" cx="88%" cy="84%" r="46%">
-      <stop offset="0%" stop-color="#B399EE" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#B399EE" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#B399EE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#34D399" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="loc_glow" cx="82%" cy="16%" r="46%">
-      <stop offset="0%" stop-color="#E5C068" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C6FF34" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="loc_frost" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F0FAF5" stop-opacity="0.095"/>
-      <stop offset="38%" stop-color="#DDF2E8" stop-opacity="0.028"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.085"/>
+      <stop offset="38%" stop-color="#C4B5FD" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.045"/>
     </linearGradient>
     <linearGradient id="loc_shard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8FAF0" stop-opacity="0.13"/>
-      <stop offset="50%" stop-color="#76C99A" stop-opacity="0.055"/>
-      <stop offset="100%" stop-color="#B399EE" stop-opacity="0.01"/>
+      <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#7F3AED" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.01"/>
     </linearGradient>
     <linearGradient id="loc_border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0.54"/>
-      <stop offset="32%" stop-color="#8DD4A8" stop-opacity="0.36"/>
-      <stop offset="68%" stop-color="#C5B2F8" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.56"/>
+      <stop offset="36%" stop-color="#7F3AED" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#34D399" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.34"/>
     </linearGradient>
     <linearGradient id="loc_glint" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#F2FBF6" stop-opacity="0.55"/>
-      <stop offset="60%" stop-color="#A8E8C2" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+      <stop offset="60%" stop-color="#C4B5FD" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="loc_clip"><rect x="0" y="0" width="1200" height="456" rx="14"/></clipPath>
     <clipPath id="loc_bar_clip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8"/></clipPath>
@@ -701,37 +701,37 @@ def build_loc_svg(data: dict) -> str:
     <rect x="0" y="0" width="1200" height="456" fill="url(#loc_orb2)"/>
     <rect x="0" y="0" width="1200" height="456" fill="url(#loc_glow)"/>
     <polygon points="0,0 288,0 132,456 0,456" fill="url(#loc_shard)"/>
-    <polygon points="948,0 1200,0 1200,328 1056,456" fill="#B399EE" fill-opacity="0.055"/>
-    <line x1="288" y1="0" x2="132" y2="456" stroke="#EBF9F2" stroke-opacity="0.11" stroke-width="0.8"/>
+    <polygon points="948,0 1200,0 1200,328 1056,456" fill="#7F3AED" fill-opacity="0.08"/>
+    <line x1="288" y1="0" x2="132" y2="456" stroke="#C4B5FD" stroke-opacity="0.16" stroke-width="0.8"/>
     <rect x="0" y="0" width="1200" height="456" fill="url(#loc_frost)"/>
     <line x1="18" y1="1.1" x2="760" y2="1.1" stroke="url(#loc_glint)" stroke-width="1.4"/>
 
     <g transform="translate(36, 20)">
-      <rect x="0" y="0" width="24" height="24" rx="5" fill="#0B1918" fill-opacity="0.72" stroke="#E8F6EE" stroke-opacity="0.34" stroke-width="1.2"/>
-      <line x1="3" y1="7" x2="21" y2="7" stroke="#8E887A" stroke-width="1.2"/>
-      <line x1="3" y1="12" x2="21" y2="12" stroke="#8E887A" stroke-width="1.2"/>
-      <line x1="3" y1="17" x2="21" y2="17" stroke="#8E887A" stroke-width="1.2"/>
-      <circle cx="7" cy="7" r="2" fill="#E05D53"><animate attributeName="cx" values="7;9;7" dur="5.2s" repeatCount="indefinite"/></circle>
-      <circle cx="12" cy="7" r="2" fill="#E5C068"><animate attributeName="opacity" values="0.7;1;0.7" dur="3.6s" repeatCount="indefinite"/></circle>
-      <circle cx="17" cy="7" r="2" fill="#9CC084"/>
-      <circle cx="9" cy="12" r="2" fill="#4A90E2"><animate attributeName="cx" values="9;7;9" dur="6.0s" repeatCount="indefinite"/></circle>
-      <circle cx="15" cy="12" r="2" fill="#B399EE"><animate attributeName="opacity" values="0.65;1;0.65" dur="4.0s" repeatCount="indefinite"/></circle>
-      <circle cx="7" cy="17" r="2" fill="#E5C068"/>
-      <circle cx="13" cy="17" r="2" fill="#9CC084"><animate attributeName="cx" values="13;16;13" dur="5.6s" repeatCount="indefinite"/></circle>
+      <rect x="0" y="0" width="24" height="24" rx="5" fill="#06050F" fill-opacity="0.76" stroke="#C4B5FD" stroke-opacity="0.36" stroke-width="1.2"/>
+      <line x1="3" y1="7" x2="21" y2="7" stroke="#9E97B5" stroke-width="1.2"/>
+      <line x1="3" y1="12" x2="21" y2="12" stroke="#9E97B5" stroke-width="1.2"/>
+      <line x1="3" y1="17" x2="21" y2="17" stroke="#9E97B5" stroke-width="1.2"/>
+      <circle cx="7" cy="7" r="2" fill="#E07A9A"><animate attributeName="cx" values="7;9;7" dur="5.2s" repeatCount="indefinite"/></circle>
+      <circle cx="12" cy="7" r="2" fill="#EAD292"><animate attributeName="opacity" values="0.7;1;0.7" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="17" cy="7" r="2" fill="#C6FF34"/>
+      <circle cx="9" cy="12" r="2" fill="#9D6BFF"><animate attributeName="cx" values="9;7;9" dur="6.0s" repeatCount="indefinite"/></circle>
+      <circle cx="15" cy="12" r="2" fill="#C4B5FD"><animate attributeName="opacity" values="0.65;1;0.65" dur="4.0s" repeatCount="indefinite"/></circle>
+      <circle cx="7" cy="17" r="2" fill="#EAD292"/>
+      <circle cx="13" cy="17" r="2" fill="#C6FF34"><animate attributeName="cx" values="13;16;13" dur="5.6s" repeatCount="indefinite"/></circle>
     </g>
-    <text x="70" y="38" class="cinzel" font-size="17.5" fill="#F4EFE6">Total Kode yang Sudah Saya Tulis</text>
-    <text x="1164" y="38" text-anchor="end" class="folio" fill="#E5C068">Verified codebase across FitzzXYZ owned and contributed repositories</text>
-    <line x1="36" y1="54" x2="1164" y2="54" stroke="#E6F5ED" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="70" y="38" class="cinzel" font-size="17.5" fill="#F4F2EA">Total Kode yang Sudah Saya Tulis</text>
+    <text x="1164" y="38" text-anchor="end" class="folio" fill="#EAD292">Verified codebase across FitzzXYZ owned and contributed repositories</text>
+    <line x1="36" y1="54" x2="1164" y2="54" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
 
-    <rect x="28" y="68" width="1144" height="362" rx="10" fill="#081414" fill-opacity="0.54" stroke="#E8F6EE" stroke-opacity="0.17" stroke-width="1"/>
-    <line x1="42" y1="68.8" x2="540" y2="68.8" stroke="#F2FBF6" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="28" y="68" width="1144" height="362" rx="11" fill="#06050F" fill-opacity="0.54" stroke="#C4B5FD" stroke-opacity="0.26" stroke-width="1"/>
+    <line x1="42" y1="68.8" x2="540" y2="68.8" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.1"/>
 
-    <text x="56" y="100" class="folio" font-size="14.5" fill="#9EE0B4">Verified source lines (no blank lines or comments)</text>
-    <text x="1144" y="100" text-anchor="end" class="folio" font-size="14.5" fill="#E5C068">Live verified codebase</text>
-    <text x="56" y="148" class="cinzel" font-size="42" font-weight="800" fill="#F4EFE6">{total_lines_str} <tspan class="folio" font-size="21" fill="#E5C068">baris kode</tspan></text>
-    <text x="1144" y="144" text-anchor="end" class="cinzel" font-size="22" fill="#E5C068">{data["total_repos"]} <tspan class="folio" font-size="16" fill="#C8C2B4">active repos, </tspan>{data["total_langs"]} <tspan class="folio" font-size="16" fill="#C8C2B4">languages</tspan></text>
-    <text x="56" y="172" class="folio" font-size="15.5" fill="#C8C2B4">{meta_str}</text>
-    <text x="1144" y="172" text-anchor="end" class="folio" font-size="14" fill="#9EE0B4">Auto-synced on every commit &amp; 15-min CI</text>
+    <text x="56" y="100" class="folio" font-size="14.5" fill="#C6FF34">Verified source lines (no blank lines or comments)</text>
+    <text x="1144" y="100" text-anchor="end" class="folio" font-size="14.5" fill="#EAD292">Live verified codebase</text>
+    <text x="56" y="148" class="cinzel" font-size="42" font-weight="800" fill="#F4F2EA">{total_lines_str} <tspan class="folio" font-size="21" fill="#EAD292">baris kode</tspan></text>
+    <text x="1144" y="144" text-anchor="end" class="cinzel" font-size="22" fill="#EAD292">{data["total_repos"]} <tspan class="folio" font-size="16" fill="#D5CFE6">active repos, </tspan>{data["total_langs"]} <tspan class="folio" font-size="16" fill="#D5CFE6">languages</tspan></text>
+    <text x="56" y="172" class="folio" font-size="15.5" fill="#D5CFE6">{meta_str}</text>
+    <text x="1144" y="172" text-anchor="end" class="folio" font-size="14" fill="#C6FF34">Auto-synced on every commit &amp; 15-min CI</text>
 
     <g clip-path="url(#loc_bar_clip)">
       {bar_svg}
@@ -740,11 +740,11 @@ def build_loc_svg(data: dict) -> str:
       </rect>
     </g>
 
-    <line x1="598" y1="224" x2="598" y2="392" stroke="#E6F5ED" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="598" y1="224" x2="598" y2="392" stroke="#7F3AED" stroke-opacity="0.22" stroke-width="1"/>
     {rows_svg}
 
-    <text x="56" y="414" class="folio" font-size="13.5" fill="#9AA49E">Dihitung dari repo milik sendiri &amp; kontribusi GitHub (termasuk private, tanpa fork), kode aktual tanpa baris kosong &amp; komentar.</text>
-    <text x="1144" y="414" text-anchor="end" class="folio" font-size="13.5" fill="#E5C068">{updated_str}</text>
+    <text x="56" y="414" class="folio" font-size="13.5" fill="#9E97B5">Dihitung dari repo milik sendiri &amp; kontribusi GitHub (termasuk private, tanpa fork), kode aktual tanpa baris kosong &amp; komentar.</text>
+    <text x="1144" y="414" text-anchor="end" class="folio" font-size="13.5" fill="#EAD292">{updated_str}</text>
   </g>
   <rect x="0.6" y="0.6" width="1198.8" height="454.8" rx="13.4" fill="none" stroke="url(#loc_border)" stroke-width="1.2"/>
 </svg>'''
@@ -833,67 +833,67 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
     for i, ((dt, v), (x, y, _)) in enumerate(zip(pts, coords)):
         day_num = str(int(dt.split("-")[2]))
         grid_lines.append(
-            f'<line x1="{x:.1f}" y1="{gy0:.1f}" x2="{x:.1f}" y2="{gy1:.1f}" stroke="#D4A843" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="3 4"/>'
+            f'<line x1="{x:.1f}" y1="{gy0:.1f}" x2="{x:.1f}" y2="{gy1:.1f}" stroke="#7F3AED" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="3 4"/>'
         )
         x_labels.append(f'<text x="{x:.1f}" y="{gy1 + 22:.1f}" text-anchor="middle" class="axis-num">{day_num}</text>')
         if v > 0 and v == peak_val:
             dots.append(
-                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="#E5C068" fill-opacity="0.32">'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="8" fill="#C6FF34" fill-opacity="0.32">'
                 f'<animate attributeName="r" values="6;16;6" dur="3.4s" repeatCount="indefinite"/>'
                 f'<animate attributeName="fill-opacity" values="0.38;0.04;0.38" dur="3.4s" repeatCount="indefinite"/>'
                 f'</circle>'
             )
-            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#F4EFE6" stroke="#E5C068" stroke-width="1.8"/>')
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#F4F2EA" stroke="#C6FF34" stroke-width="1.8"/>')
         elif v > 0:
-            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.2" fill="#F4EFE6" stroke="#B399EE" stroke-width="1.6"/>')
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.2" fill="#F4F2EA" stroke="#9D6BFF" stroke-width="1.6"/>')
         else:
-            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="#F4EFE6" stroke="#8BA872" stroke-width="1.1" fill-opacity="0.9"/>')
+            dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.4" fill="#F4F2EA" stroke="#7F3AED" stroke-width="1.1" fill-opacity="0.72"/>')
 
     period_total = sum(vals)
     ag_bg_path = os.path.join(ASSETS_DIR, "backgrounds", "loc-glass-bg-b64.txt")
     ag_bg_uri = open(ag_bg_path, "r", encoding="ascii").read().strip() if os.path.exists(ag_bg_path) else ""
-    ag_bg_el = f'<image href="{ag_bg_uri}" x="0" y="0" width="1200" height="364" preserveAspectRatio="xMidYMid slice" opacity="0.38"/>' if ag_bg_uri else ""
+    ag_bg_el = f'<image href="{ag_bg_uri}" x="0" y="0" width="1200" height="364" preserveAspectRatio="xMidYMid slice" opacity="0.46"/>' if ag_bg_uri else ""
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 364" width="100%" height="100%">
   <defs>
     <linearGradient id="ag_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091314"/>
-      <stop offset="50%" stop-color="#0F1C1B"/>
-      <stop offset="100%" stop-color="#171426"/>
+      <stop offset="0%" stop-color="#04040A"/>
+      <stop offset="52%" stop-color="#090716"/>
+      <stop offset="100%" stop-color="#120B26"/>
     </linearGradient>
     <radialGradient id="ag_orb1" cx="84%" cy="16%" r="48%">
-      <stop offset="0%" stop-color="#E5C068" stop-opacity="0.19"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7F3AED" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7F3AED" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="ag_orb2" cx="16%" cy="84%" r="48%">
-      <stop offset="0%" stop-color="#45D496" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#45D496" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="ag_frost" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F0FAF5" stop-opacity="0.09"/>
-      <stop offset="45%" stop-color="#DDF2E8" stop-opacity="0.025"/>
-      <stop offset="100%" stop-color="#C9B8F8" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="45%" stop-color="#C4B5FD" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.045"/>
     </linearGradient>
     <linearGradient id="ag_border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0.54"/>
-      <stop offset="32%" stop-color="#8DD4A8" stop-opacity="0.36"/>
-      <stop offset="68%" stop-color="#C5B2F8" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.56"/>
+      <stop offset="36%" stop-color="#7F3AED" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#34D399" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.34"/>
     </linearGradient>
     <linearGradient id="ag_glint" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#F2FBF6" stop-opacity="0.54"/>
-      <stop offset="58%" stop-color="#A8E8C2" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="58%" stop-color="#C4B5FD" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ag_line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7EE8B2"/>
-      <stop offset="55%" stop-color="#C4B2F8"/>
-      <stop offset="100%" stop-color="#F0CD78"/>
+      <stop offset="0%" stop-color="#C6FF34"/>
+      <stop offset="55%" stop-color="#9D6BFF"/>
+      <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
     <linearGradient id="ag_area" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#7EE8B2" stop-opacity="0.30"/>
-      <stop offset="65%" stop-color="#B399EE" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#091314" stop-opacity="0.0"/>
+      <stop offset="0%" stop-color="#7F3AED" stop-opacity="0.36"/>
+      <stop offset="65%" stop-color="#34D399" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#04050A" stop-opacity="0.0"/>
     </linearGradient>
     <clipPath id="ag_clip"><rect x="0" y="0" width="1200" height="364" rx="14"/></clipPath>
     <style>
@@ -911,8 +911,8 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
       }}
       .cinzel {{ font-family: 'Cinzel', Georgia, serif; font-weight: 600; }}
       .folio {{ font-family: 'CormorantItalic', Georgia, serif; font-style: italic; }}
-      .axis-num {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 12px; fill: #9EE0B4; font-variant-numeric: tabular-nums; }}
-      .axis-title {{ font-family: 'Cinzel', Georgia, serif; font-size: 11.5px; fill: #E5C068; letter-spacing: 1.4px; }}
+      .axis-num {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 12px; fill: #C4B5FD; font-variant-numeric: tabular-nums; }}
+      .axis-title {{ font-family: 'Cinzel', Georgia, serif; font-size: 11.5px; fill: #EAD292; letter-spacing: 1.4px; }}
     </style>
   </defs>
 
@@ -921,16 +921,16 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
     {ag_bg_el}
     <rect x="0" y="0" width="1200" height="364" fill="url(#ag_orb1)"/>
     <rect x="0" y="0" width="1200" height="364" fill="url(#ag_orb2)"/>
-    <polygon points="888,0 1200,0 1200,364 1020,364" fill="#76C99A" fill-opacity="0.05"/>
-    <polygon points="0,110 164,0 250,364 0,364" fill="#4AD696" fill-opacity="0.045"/>
+    <polygon points="888,0 1200,0 1200,364 1020,364" fill="#7F3AED" fill-opacity="0.075"/>
+    <polygon points="0,110 164,0 250,364 0,364" fill="#34D399" fill-opacity="0.045"/>
     <rect x="0" y="0" width="1200" height="364" fill="url(#ag_frost)"/>
     <line x1="18" y1="1.1" x2="760" y2="1.1" stroke="url(#ag_glint)" stroke-width="1.4"/>
 
-    <text x="36" y="40" class="cinzel" font-size="17.5" fill="#F4EFE6">{USERNAME}’s 31-Day Contribution Curve</text>
-    <text x="1164" y="40" text-anchor="end" class="folio" font-size="14.5" fill="#E5C068">{period_total} contributions in the last 31 days — {updated_str}</text>
-    <line x1="36" y1="54" x2="1164" y2="54" stroke="#E6F5ED" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="36" y="40" class="cinzel" font-size="17.5" fill="#F4F2EA">{USERNAME}’s 31-Day Contribution Curve</text>
+    <text x="1164" y="40" text-anchor="end" class="folio" font-size="14.5" fill="#EAD292">{period_total} contributions in the last 31 days — {updated_str}</text>
+    <line x1="36" y1="54" x2="1164" y2="54" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
 
-    <rect x="64" y="68" width="1102" height="248" rx="10" fill="#081414" fill-opacity="0.48" stroke="#E8F6EE" stroke-opacity="0.15" stroke-width="1"/>
+    <rect x="64" y="68" width="1102" height="248" rx="11" fill="#06050F" fill-opacity="0.54" stroke="#C4B5FD" stroke-opacity="0.24" stroke-width="1"/>
 
     <text x="34" y="188" text-anchor="middle" transform="rotate(-90 34 188)" class="axis-title">CONTRIBUTIONS</text>
     <text x="624" y="340" text-anchor="middle" class="axis-title">DAYS</text>
@@ -940,10 +940,10 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
 
     <path d="{area_d}" fill="url(#ag_area)"/>
     <path id="ag_curve_path" d="{line_d}" fill="none" stroke="url(#ag_line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle r="5" fill="#E5C068" fill-opacity="0.35">
+    <circle r="5" fill="#C6FF34" fill-opacity="0.38">
       <animateMotion dur="8.5s" repeatCount="indefinite" path="{line_d}"/>
     </circle>
-    <circle r="2.6" fill="#F4EFE6">
+    <circle r="2.6" fill="#F4F2EA">
       <animateMotion dur="8.5s" repeatCount="indefinite" path="{line_d}"/>
     </circle>
     {"".join(dots)}
@@ -967,11 +967,11 @@ def update_live_github_widgets(loc_data: dict | None = None):
             html,
         )
         if cells and os.path.exists(OUT_GRID_SVG):
-            level_colors = {0: "#171D19", 1: "#35523A", 2: "#5F7A50", 3: "#8BA872", 4: "#E5C068"}
+            level_colors = {0: "#110F1D", 1: "#3B1D73", 2: "#6B2ED4", 3: "#34D399", 4: "#C6FF34"}
             rect_parts = []
             for idx, (_, r, c, lvl) in enumerate(cells):
                 lv = int(lvl)
-                col = level_colors.get(lv, "#171D19")
+                col = level_colors.get(lv, "#110F1D")
                 rx, ry = 58 + int(c) * 21, 72 + int(r) * 21
                 if lv >= 3:
                     dur = 3.2 + (idx % 4) * 0.6
@@ -1030,13 +1030,13 @@ def update_live_github_widgets(loc_data: dict | None = None):
                 ledger = f.read()
             if total_contribs is not None:
                 ledger = re.sub(
-                    r'(<text x="(?:36|214)" y="(?:86|98)" class="cinzel-bold" font-size="34" fill="#F4EFE6">)\d+(</text>)',
+                    r'(<text x="(?:36|214)" y="(?:86|98)" class="cinzel-bold" font-size="34" fill="#F4(?:EFE6|F2EA)">)\d+(</text>)',
                     rf"\g<1>{total_contribs}\g<2>",
                     ledger,
                 )
             if commits:
                 ledger = re.sub(
-                    r'(<text x="(?:340|464)" y="(?:86|98)" class="cinzel-bold" font-size="34" fill="#F4EFE6">)\d+(</text>)',
+                    r'(<text x="(?:340|464)" y="(?:86|98)" class="cinzel-bold" font-size="34" fill="#F4(?:EFE6|F2EA)">)\d+(</text>)',
                     rf"\g<1>{commits}\g<2>",
                     ledger,
                 )
@@ -1055,7 +1055,7 @@ def update_live_github_widgets(loc_data: dict | None = None):
             ledger = re.sub(r"(?:May – Nov 2026|Live · \d{2} [A-Za-z]{3} \d{4}) · GitHub", live_date, ledger)
             if followers is not None and following is not None:
                 ledger = re.sub(
-                    r'(<text x="(?:936|964)" y="(?:86|98)" class="cinzel-bold" font-size="34" fill="#F4EFE6">)\d+(</text>)',
+                    r'(<text x="(?:936|964)" y="(?:86|98)" class="cinzel-bold" font-size="34" fill="#F4(?:EFE6|F2EA)">)\d+(</text>)',
                     rf"\g<1>{followers}\g<2>",
                     ledger,
                 )
@@ -1073,7 +1073,7 @@ def update_live_github_widgets(loc_data: dict | None = None):
                 parts = []
                 for idx in range(18):
                     bx = 536 + idx * 32
-                    col = active_col if idx < n_fill else "#1F2622"
+                    col = active_col if idx < n_fill else "#161224"
                     parts.append(f'<rect x="{bx}" y="{y_pos}" width="24" height="20" rx="3" fill="{col}"/>')
                 return "<g>" + "\n      ".join(parts) + "</g>"
 
@@ -1081,8 +1081,8 @@ def update_live_github_widgets(loc_data: dict | None = None):
                 str_val = min(18, max(8, 5 + commits // 12))
                 adv = re.sub(r"\d+\s+repository commits", f"{commits} repository commits", adv)
                 adv = re.sub(
-                    r'(<text x="506" y="151" text-anchor="end" class="mono" font-size="20" font-weight="700" fill="#9CC084">)\d+(</text>\s*)<g>(?:<rect x="\d+" y="134"[^>]+/>\s*)+</g>',
-                    rf"\g<1>{str_val}\g<2>{make_blocks(134, str_val, '#789B64')}",
+                    r'(<text x="506" y="151" text-anchor="end" class="mono" font-size="20" font-weight="700" fill="#(?:9CC084|C6FF34)">)\d+(</text>\s*)<g>(?:<rect x="\d+" y="134"[^>]+/>\s*)+</g>',
+                    rf"\g<1>{str_val}\g<2>{make_blocks(134, str_val, '#C6FF34')}",
                     adv,
                     count=1,
                 )
@@ -1090,8 +1090,8 @@ def update_live_github_widgets(loc_data: dict | None = None):
                 cha_val = min(18, max(4, followers))
                 adv = re.sub(r"\d+\s+guild followers · \d+\s+following", f"{followers} guild followers · {following} following", adv)
                 adv = re.sub(
-                    r'(<text x="506" y="367" text-anchor="end" class="mono" font-size="20" font-weight="700" fill="#E5C068">)\d+(</text>\s*)<g>(?:<rect x="\d+" y="350"[^>]+/>\s*)+</g>',
-                    rf"\g<1>{cha_val}\g<2>{make_blocks(350, cha_val, '#D4A843')}",
+                    r'(<text x="506" y="367" text-anchor="end" class="mono" font-size="20" font-weight="700" fill="#(?:E5C068|EAD292)">)\d+(</text>\s*)<g>(?:<rect x="\d+" y="350"[^>]+/>\s*)+</g>',
+                    rf"\g<1>{cha_val}\g<2>{make_blocks(350, cha_val, '#EAD292')}",
                     adv,
                     count=1,
                 )
@@ -1099,8 +1099,8 @@ def update_live_github_widgets(loc_data: dict | None = None):
                 con_val = min(18, max(5, 3 + total_contribs // 10))
                 adv = re.sub(r"\d+\s+day best streak · \d+\s+contributions", f"{best_streak} day best streak · {total_contribs} contributions", adv)
                 adv = re.sub(
-                    r'(<text x="506" y="421" text-anchor="end" class="mono" font-size="20" font-weight="700" fill="#7DA8E6">)\d+(</text>\s*)<g>(?:<rect x="\d+" y="404"[^>]+/>\s*)+</g>',
-                    rf"\g<1>{con_val}\g<2>{make_blocks(404, con_val, '#7DA8E6')}",
+                    r'(<text x="506" y="421" text-anchor="end" class="mono" font-size="20" font-weight="700" fill="#(?:7DA8E6|9D6BFF)">)\d+(</text>\s*)<g>(?:<rect x="\d+" y="404"[^>]+/>\s*)+</g>',
+                    rf"\g<1>{con_val}\g<2>{make_blocks(404, con_val, '#9D6BFF')}",
                     adv,
                     count=1,
                 )
@@ -1137,7 +1137,7 @@ def update_live_github_widgets(loc_data: dict | None = None):
                 with open(OUT_DASH_SVG, "r", encoding="utf-8") as f:
                     dash = f.read()
                 dash = re.sub(
-                    r'(<text x="424" y="92" class="cinzel" font-size="11.5" fill="#9CC084" letter-spacing="1">)[^<]+(</text>)',
+                    r'(<text x="424" y="92" class="cinzel" font-size="11.5" fill="#(?:9CC084|C6FF34)" letter-spacing="1">)[^<]+(</text>)',
                     rf"\g<1>LIVE LATEST QUEST · {rlang}\g<2>",
                     dash,
                     count=1,
@@ -1185,16 +1185,16 @@ def build_fantasy_badges(followers: int = 6, pub_repos: int = 3, active_repos: i
         return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 32" width="{w}" height="32">
   <defs>
     <linearGradient id="bg_glass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#142723"/>
-      <stop offset="55%" stop-color="#101D1E"/>
-      <stop offset="100%" stop-color="#1B172B"/>
+      <stop offset="0%" stop-color="#0A0918"/>
+      <stop offset="55%" stop-color="#06050F"/>
+      <stop offset="100%" stop-color="#140D2A"/>
     </linearGradient>
     <linearGradient id="bg_top" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#F2FBF6" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="31" rx="9" fill="url(#bg_glass)" stroke="{border_col}" stroke-opacity="0.52" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="{w - 1}" height="31" rx="9" fill="url(#bg_glass)" stroke="{border_col}" stroke-opacity="0.58" stroke-width="1"/>
   <rect x="1.5" y="1.2" width="{w - 3}" height="14" rx="7.5" fill="url(#bg_top)"/>
   {icon_svg}
   {text_svg}
@@ -1217,17 +1217,17 @@ def build_fantasy_badges(followers: int = 6, pub_repos: int = 3, active_repos: i
         '</g>'
     )
     gfy_icon = (
-        '<line x1="15" y1="12" x2="23" y2="12" stroke="#D4A843" stroke-width="1.2"/>'
-        '<line x1="15" y1="12" x2="19" y2="20" stroke="#D4A843" stroke-width="1.2"/>'
-        '<line x1="23" y1="12" x2="19" y2="20" stroke="#D4A843" stroke-width="1.2"/>'
-        '<circle cx="15" cy="12" r="2.1" fill="#E5C068"/>'
-        '<circle cx="23" cy="12" r="2.1" fill="#9CC084"/>'
-        '<circle cx="19" cy="20" r="2.1" fill="#B399EE"/>'
+        '<line x1="15" y1="12" x2="23" y2="12" stroke="#7F3AED" stroke-width="1.2"/>'
+        '<line x1="15" y1="12" x2="19" y2="20" stroke="#7F3AED" stroke-width="1.2"/>'
+        '<line x1="23" y1="12" x2="19" y2="20" stroke="#7F3AED" stroke-width="1.2"/>'
+        '<circle cx="15" cy="12" r="2.1" fill="#EAD292"/>'
+        '<circle cx="23" cy="12" r="2.1" fill="#C6FF34"/>'
+        '<circle cx="19" cy="20" r="2.1" fill="#9D6BFF"/>'
     )
     sync_icon = (
-        '<circle cx="19" cy="16" r="4" fill="#9CC084">'
+        '<circle cx="19" cy="16" r="4" fill="#C6FF34">'
         '<animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/></circle>'
-        '<circle cx="19" cy="16" r="7" fill="none" stroke="#9CC084" stroke-width="1">'
+        '<circle cx="19" cy="16" r="7" fill="none" stroke="#C6FF34" stroke-width="1">'
         '<animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/>'
         '<animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite"/></circle>'
     )
@@ -1235,23 +1235,23 @@ def build_fantasy_badges(followers: int = 6, pub_repos: int = 3, active_repos: i
     f_sans = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif"
     badges = {
         "badge-instagram.svg": simple_pill(
-            114, "#B399EE",
-            f'<text x="36" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4EFE6">@fitzz_xyz</text>',
+            114, "#9D6BFF",
+            f'<text x="36" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4F2EA">@fitzz_xyz</text>',
             ig_icon,
         ),
         "badge-repos.svg": simple_pill(
-            158, "#9CC084",
-            f'<text x="36" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4EFE6">FitzzXYZ <tspan fill="#9CC084" font-weight="500">· {active_repos} repos</tspan></text>',
+            158, "#C6FF34",
+            f'<text x="36" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4F2EA">FitzzXYZ <tspan fill="#C6FF34" font-weight="500">· {active_repos} repos</tspan></text>',
             gh_icon,
         ),
         "badge-graphify.svg": simple_pill(
-            162, "#E5C068",
-            f'<text x="36" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4EFE6">Graphify <tspan fill="#E5C068" font-weight="500">· 24 nodes</tspan></text>',
+            162, "#EAD292",
+            f'<text x="36" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4F2EA">Graphify <tspan fill="#EAD292" font-weight="500">· 24 nodes</tspan></text>',
             gfy_icon,
         ),
         "badge-sync.svg": simple_pill(
-            148, "#7DA8E6",
-            f'<text x="34" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4EFE6">Live <tspan fill="#8E96AA" font-weight="500">· {sync_str}</tspan></text>',
+            148, "#7F3AED",
+            f'<text x="34" y="20.5" font-family="{f_sans}" font-size="12.5" font-weight="600" fill="#F4F2EA">Live <tspan fill="#C4B5FD" font-weight="500">· {sync_str}</tspan></text>',
             sync_icon,
         ),
     }

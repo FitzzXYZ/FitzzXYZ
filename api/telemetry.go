@@ -182,10 +182,10 @@ func clampPct(val, maxVal int) float64 {
 func RenderSVG(rep TelemetryReport) string {
 	s := rep.Snapshot
 	storageBadge := "Upstash Redis (iad1)"
-	storageCol := "#9CC084"
+	storageCol := "#C6FF34"
 	if rep.Storage != "upstash" {
 		storageBadge = "Memory Fallback"
-		storageCol = "#E5C068"
+		storageCol = "#EAD292"
 	}
 
 	const barMaxW = 684.0
@@ -206,40 +206,49 @@ func RenderSVG(rep TelemetryReport) string {
 
 	return fmt.Sprintf(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" width="100%%" height="100%%" role="img" aria-label="Global Dungeon Telemetry — Go Serverless Ledger">
   <defs>
+    <filter id="go_blur" x="-20%%" y="-20%%" width="140%%" height="140%%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
     <linearGradient id="go_bg" x1="0%%" y1="0%%" x2="100%%" y2="100%%">
-      <stop offset="0%%" stop-color="#091314"/>
-      <stop offset="50%%" stop-color="#0F1C1C"/>
-      <stop offset="100%%" stop-color="#171426"/>
+      <stop offset="0%%" stop-color="#04040A"/>
+      <stop offset="50%%" stop-color="#090716"/>
+      <stop offset="100%%" stop-color="#120B26"/>
     </linearGradient>
     <radialGradient id="go_orb1" cx="14%%" cy="18%%" r="46%%">
-      <stop offset="0%%" stop-color="#45D496" stop-opacity="0.24"/>
-      <stop offset="100%%" stop-color="#45D496" stop-opacity="0"/>
+      <stop offset="0%%" stop-color="#7F3AED" stop-opacity="0.40"/>
+      <stop offset="100%%" stop-color="#7F3AED" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="go_orb2" cx="88%%" cy="84%%" r="46%%">
-      <stop offset="0%%" stop-color="#7DA8E6" stop-opacity="0.22"/>
-      <stop offset="100%%" stop-color="#7DA8E6" stop-opacity="0"/>
+      <stop offset="0%%" stop-color="#34D399" stop-opacity="0.20"/>
+      <stop offset="100%%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="go_pane_glass" x1="0%%" y1="0%%" x2="100%%" y2="100%%">
+      <stop offset="0%%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="35%%" stop-color="#C4B5FD" stop-opacity="0.05"/>
+      <stop offset="70%%" stop-color="#090717" stop-opacity="0.46"/>
+      <stop offset="100%%" stop-color="#34D399" stop-opacity="0.06"/>
+    </linearGradient>
     <linearGradient id="go_frost" x1="0%%" y1="0%%" x2="100%%" y2="100%%">
-      <stop offset="0%%" stop-color="#F0FAF5" stop-opacity="0.095"/>
-      <stop offset="40%%" stop-color="#DDF2E8" stop-opacity="0.028"/>
-      <stop offset="100%%" stop-color="#E5C068" stop-opacity="0.05"/>
+      <stop offset="0%%" stop-color="#FFFFFF" stop-opacity="0.075"/>
+      <stop offset="40%%" stop-color="#C4B5FD" stop-opacity="0.025"/>
+      <stop offset="100%%" stop-color="#C6FF34" stop-opacity="0.04"/>
     </linearGradient>
     <linearGradient id="go_rim" x1="0%%" y1="0%%" x2="100%%" y2="100%%">
-      <stop offset="0%%" stop-color="#F2FBF6" stop-opacity="0.54"/>
-      <stop offset="32%%" stop-color="#8DD4A8" stop-opacity="0.38"/>
-      <stop offset="68%%" stop-color="#7DA8E6" stop-opacity="0.30"/>
-      <stop offset="100%%" stop-color="#E5C068" stop-opacity="0.34"/>
+      <stop offset="0%%" stop-color="#FFFFFF" stop-opacity="0.60"/>
+      <stop offset="34%%" stop-color="#9D6BFF" stop-opacity="0.54"/>
+      <stop offset="68%%" stop-color="#34D399" stop-opacity="0.44"/>
+      <stop offset="100%%" stop-color="#C6FF34" stop-opacity="0.38"/>
     </linearGradient>
     <linearGradient id="go_glint" x1="0%%" y1="0%%" x2="100%%" y2="0%%">
-      <stop offset="0%%" stop-color="#F2FBF6" stop-opacity="0"/>
-      <stop offset="22%%" stop-color="#F2FBF6" stop-opacity="0.56"/>
-      <stop offset="58%%" stop-color="#A8E8C2" stop-opacity="0.25"/>
-      <stop offset="100%%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="58%%" stop-color="#C4B5FD" stop-opacity="0.38"/>
+      <stop offset="100%%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="go_shimmer" x1="0%%" y1="0%%" x2="100%%" y2="0%%">
-      <stop offset="0%%" stop-color="#F2FBF6" stop-opacity="0"/>
-      <stop offset="50%%" stop-color="#F2FBF6" stop-opacity="0.72"/>
-      <stop offset="100%%" stop-color="#F2FBF6" stop-opacity="0"/>
+      <stop offset="0%%" stop-color="#F4F2EA" stop-opacity="0"/>
+      <stop offset="50%%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%%" stop-color="#F4F2EA" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="go_clip"><rect x="0" y="0" width="1200" height="184" rx="14"/></clipPath>
     <clipPath id="go_b1"><rect x="472" y="79" width="%d" height="6" rx="3"/></clipPath>
@@ -257,55 +266,62 @@ func RenderSVG(rep TelemetryReport) string {
 
   <g clip-path="url(#go_clip)">
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_bg)"/>
+    <g filter="url(#go_blur)">
+      <ellipse cx="180" cy="64" rx="160" ry="60" fill="#7F3AED" fill-opacity="0.44"/>
+      <ellipse cx="590" cy="140" rx="180" ry="56" fill="#22C55E" fill-opacity="0.22"/>
+      <ellipse cx="990" cy="64" rx="170" ry="60" fill="#A855F7" fill-opacity="0.30"/>
+    </g>
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_orb1)"/>
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_orb2)"/>
-    <!-- Subtle Atmospheric Aureole Mountain Horizon Silhouette Behind Frosted Panes -->
-    <path d="M 0 184 L 0 132 Q 160 88 330 122 T 680 104 T 1020 126 L 1200 96 L 1200 184 Z" fill="#1C3D38" fill-opacity="0.34"/>
-    <path d="M 0 184 L 0 152 Q 220 116 470 144 T 910 128 L 1200 142 L 1200 184 Z" fill="#112227" fill-opacity="0.52"/>
-    <circle cx="441" cy="172" r="1.6" fill="#7EE8B2" opacity="0"><animate attributeName="cy" values="172;24" dur="8.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.2s" repeatCount="indefinite"/></circle>
-    <circle cx="812" cy="174" r="1.5" fill="#F0CD78" opacity="0"><animate attributeName="cy" values="174;26" dur="9.4s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.65;0" dur="9.4s" begin="2.5s" repeatCount="indefinite"/></circle>
-    <polygon points="0,0 260,0 144,184 0,184" fill="#76C99A" fill-opacity="0.06"/>
-    <polygon points="940,0 1200,0 1200,184 1044,184" fill="#7DA8E6" fill-opacity="0.06"/>
+    <!-- Subtle Atmospheric Übel-Tinted Horizon Silhouette Behind Frosted Panes -->
+    <path d="M 0 184 L 0 132 Q 160 88 330 122 T 680 104 T 1020 126 L 1200 96 L 1200 184 Z" fill="#1F123A" fill-opacity="0.46"/>
+    <path d="M 0 184 L 0 152 Q 220 116 470 144 T 910 128 L 1200 142 L 1200 184 Z" fill="#0B091A" fill-opacity="0.62"/>
+    <circle cx="441" cy="172" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="172;24" dur="8.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.76;0" dur="8.2s" repeatCount="indefinite"/></circle>
+    <circle cx="812" cy="174" r="1.5" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="174;26" dur="9.4s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.74;0" dur="9.4s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <polygon points="0,0 260,0 144,184 0,184" fill="#7F3AED" fill-opacity="0.09"/>
+    <polygon points="940,0 1200,0 1200,184 1044,184" fill="#34D399" fill-opacity="0.055"/>
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_frost)"/>
     <line x1="18" y1="1.1" x2="760" y2="1.1" stroke="url(#go_glint)" stroke-width="1.4"/>
 
     <!-- Editorial Header Bar -->
-    <text x="28" y="31" class="t-title" font-size="15.5" fill="#F4EFE6">Global Dungeon Ledger</text>
-    <text x="234" y="31" class="t-it" font-size="14" fill="#A4B4AE">Go Serverless runtime</text>
-    <rect x="1008" y="14" width="168" height="22" rx="11" fill="#081516" fill-opacity="0.62" stroke="#E8F6EE" stroke-opacity="0.22" stroke-width="0.9"/>
+    <text x="28" y="31" class="t-title" font-size="15.5" fill="#F4F2EA">Global Dungeon Ledger</text>
+    <text x="234" y="31" class="t-it" font-size="14" fill="#C4B5FD">Go Serverless runtime</text>
+    <rect x="1008" y="14" width="168" height="22" rx="11" fill="url(#go_pane_glass)" stroke="#C4B5FD" stroke-opacity="0.32" stroke-width="0.9"/>
     <text x="1092" y="29" text-anchor="middle" class="t-mono" font-size="10.8" fill="%s">%s</text>
 
     <!-- Floating Frosted Glass Pane I (Left 35%% Victory Anchor) -->
-    <rect x="20" y="46" width="414" height="124" rx="11" fill="#081517" fill-opacity="0.54" stroke="#E8F6EE" stroke-opacity="0.24" stroke-width="1"/>
-    <line x1="34" y1="46.8" x2="310" y2="46.8" stroke="#F2FBF6" stroke-opacity="0.38" stroke-width="1.1"/>
-    <text x="36" y="70" class="t-body" font-size="13.5" fill="#9EE0B4">Chambers cleared across all visitors</text>
-    <text x="36" y="114" class="t-num" font-size="42" fill="#F4EFE6">%d</text>
-    <text x="132" y="103" class="t-it" font-size="15.5" fill="#F0CD78">%s</text>
-    <text x="132" y="120" class="t-body" font-size="13" fill="#D2D8D4">Relic: %s</text>
+    <rect x="20" y="48" width="414" height="124" rx="12" fill="#020108" fill-opacity="0.46"/>
+    <rect x="20" y="46" width="414" height="124" rx="12" fill="url(#go_pane_glass)" stroke="url(#go_rim)" stroke-width="1.05"/>
+    <line x1="34" y1="46.8" x2="310" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.2"/>
+    <text x="36" y="70" class="t-body" font-size="13.5" fill="#C6FF34">Chambers cleared across all visitors</text>
+    <text x="36" y="114" class="t-num" font-size="42" fill="#F4F2EA">%d</text>
+    <text x="132" y="103" class="t-it" font-size="15.5" fill="#EAD292">%s</text>
+    <text x="132" y="120" class="t-body" font-size="13" fill="#D5CFE6">Relic: %s</text>
 
-    <rect x="34" y="133" width="386" height="26" rx="7" fill="#0B1E1F" fill-opacity="0.62" stroke="#E8F6EE" stroke-opacity="0.16" stroke-width="0.8"/>
-    <text x="46" y="150" class="t-mono" font-size="11.2" fill="#D2D8D4">%d turns cast</text>
-    <text x="408" y="150" text-anchor="end" class="t-mono" font-size="11.2" fill="#9EE0B4">%d Frieren rescues</text>
+    <rect x="34" y="133" width="386" height="26" rx="7" fill="#0B0918" fill-opacity="0.62" stroke="#9D6BFF" stroke-opacity="0.34" stroke-width="0.8"/>
+    <text x="46" y="150" class="t-mono" font-size="11.2" fill="#D5CFE6">%d turns cast</text>
+    <text x="408" y="150" text-anchor="end" class="t-mono" font-size="11.2" fill="#C6FF34">%d Frieren rescues</text>
 
     <!-- Floating Frosted Glass Pane II (Right 61%% Comparative Ledger) -->
-    <rect x="448" y="46" width="732" height="124" rx="11" fill="#081517" fill-opacity="0.52" stroke="#E8F6EE" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="464" y1="46.8" x2="920" y2="46.8" stroke="#F2FBF6" stroke-opacity="0.36" stroke-width="1.1"/>
-    <text x="472" y="71" class="t-body" font-size="14" fill="#F4EFE6">Authentic grimoire discoveries</text>
-    <text x="1156" y="71" text-anchor="end" class="t-mono" font-size="12" fill="#9EE0B4">%.1f%% (%d found)</text>
-    <rect x="472" y="79" width="684" height="6" rx="3" fill="#0B1E1F" fill-opacity="0.78"/>
-    <rect x="472" y="79" width="%d" height="6" rx="3" fill="#7EE8B2"/>
+    <rect x="448" y="48" width="732" height="124" rx="12" fill="#020108" fill-opacity="0.46"/>
+    <rect x="448" y="46" width="732" height="124" rx="12" fill="url(#go_pane_glass)" stroke="url(#go_rim)" stroke-width="1.05"/>
+    <line x1="464" y1="46.8" x2="920" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.2"/>
+    <text x="472" y="71" class="t-body" font-size="14" fill="#F4F2EA">Authentic grimoire discoveries</text>
+    <text x="1156" y="71" text-anchor="end" class="t-mono" font-size="12" fill="#C6FF34">%.1f%% (%d found)</text>
+    <rect x="472" y="79" width="684" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
+    <rect x="472" y="79" width="%d" height="6" rx="3" fill="#C6FF34"/>
     <g clip-path="url(#go_b1)"><rect x="380" y="78" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.45;1" dur="6.8s" repeatCount="indefinite"/></rect></g>
 
-    <text x="472" y="110" class="t-body" font-size="14" fill="#F4EFE6">Mimic trap encounters <tspan class="t-it" font-size="13" fill="#9AA49E">(Frieren claims 99%% safe)</tspan></text>
-    <text x="1156" y="110" text-anchor="end" class="t-mono" font-size="12" fill="#D4886A">%.1f%% (%d traps)</text>
-    <rect x="472" y="118" width="684" height="6" rx="3" fill="#0B1E1F" fill-opacity="0.78"/>
-    <rect x="472" y="118" width="%d" height="6" rx="3" fill="#D4886A"/>
+    <text x="472" y="110" class="t-body" font-size="14" fill="#F4F2EA">Mimic trap encounters <tspan class="t-it" font-size="13" fill="#C4B5FD">(Frieren claims 99%% safe)</tspan></text>
+    <text x="1156" y="110" text-anchor="end" class="t-mono" font-size="12" fill="#C4B5FD">%.1f%% (%d traps)</text>
+    <rect x="472" y="118" width="684" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
+    <rect x="472" y="118" width="%d" height="6" rx="3" fill="#7F3AED"/>
     <g clip-path="url(#go_b2)"><rect x="380" y="117" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.45;1" dur="7.4s" begin="1.4s" repeatCount="indefinite"/></rect></g>
 
-    <text x="472" y="149" class="t-body" font-size="14" fill="#F4EFE6">Spiegel boss integrity <tspan class="t-it" font-size="13" fill="#D2D8D4">— %s</tspan></text>
-    <text x="1156" y="149" text-anchor="end" class="t-mono" font-size="12" fill="#F0CD78">%d / %d HP</text>
-    <rect x="472" y="157" width="684" height="6" rx="3" fill="#0B1E1F" fill-opacity="0.78"/>
-    <rect x="472" y="157" width="%d" height="6" rx="3" fill="#F0CD78"/>
+    <text x="472" y="149" class="t-body" font-size="14" fill="#F4F2EA">Spiegel boss integrity <tspan class="t-it" font-size="13" fill="#D5CFE6">— %s</tspan></text>
+    <text x="1156" y="149" text-anchor="end" class="t-mono" font-size="12" fill="#34D399">%d / %d HP</text>
+    <rect x="472" y="157" width="684" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
+    <rect x="472" y="157" width="%d" height="6" rx="3" fill="#34D399"/>
     <g clip-path="url(#go_b3)"><rect x="380" y="156" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.45;1" dur="7.0s" begin="2.8s" repeatCount="indefinite"/></rect></g>
   </g>
   <rect x="0.6" y="0.6" width="1198.8" height="182.8" rx="13.4" fill="none" stroke="url(#go_rim)" stroke-width="1.2"/>

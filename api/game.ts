@@ -815,50 +815,56 @@ export function buildGameSvg(st: ArenaState): string {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="100%" height="100%" role="img" aria-label="The King’s Tomb: First-Class Exam and Reliquary Trial">
   <defs>
     <linearGradient id="gm_bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091314"/>
-      <stop offset="50%" stop-color="#0F1C1B"/>
-      <stop offset="100%" stop-color="#171426"/>
+      <stop offset="0%" stop-color="#04040A"/>
+      <stop offset="52%" stop-color="#090716"/>
+      <stop offset="100%" stop-color="#120B26"/>
     </linearGradient>
-    <radialGradient id="gm_orb1" cx="14%" cy="16%" r="46%">
-      <stop offset="0%" stop-color="#45D496" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#45D496" stop-opacity="0"/>
+    <radialGradient id="gm_orb1" cx="14%" cy="16%" r="48%">
+      <stop offset="0%" stop-color="#7F3AED" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#7F3AED" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="gm_orb2" cx="88%" cy="82%" r="48%">
-      <stop offset="0%" stop-color="#B399EE" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#B399EE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="gm_orb3" cx="54%" cy="8%" r="36%">
-      <stop offset="0%" stop-color="#E5C068" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#C6FF34" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="gm_pane_glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.105"/>
+      <stop offset="35%" stop-color="#C4B5FD" stop-opacity="0.05"/>
+      <stop offset="70%" stop-color="#090717" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.06"/>
+    </linearGradient>
     <linearGradient id="gm_frost" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F0FAF5" stop-opacity="0.095"/>
-      <stop offset="38%" stop-color="#DDF2E8" stop-opacity="0.028"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0.05"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.075"/>
+      <stop offset="38%" stop-color="#C4B5FD" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.045"/>
     </linearGradient>
     <linearGradient id="gm_border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0.54"/>
-      <stop offset="32%" stop-color="#8DD4A8" stop-opacity="0.38"/>
-      <stop offset="68%" stop-color="#C5B2F8" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0.34"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="36%" stop-color="#9D6BFF" stop-opacity="0.54"/>
+      <stop offset="72%" stop-color="#34D399" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0.38"/>
     </linearGradient>
     <linearGradient id="gm_glint" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F2FBF6" stop-opacity="0"/>
-      <stop offset="22%" stop-color="#F2FBF6" stop-opacity="0.56"/>
-      <stop offset="58%" stop-color="#A8E8C2" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#E5C068" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="58%" stop-color="#C4B5FD" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="hp_g" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#489268"/>
-      <stop offset="100%" stop-color="#7EE8B2"/>
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#C6FF34"/>
     </linearGradient>
     <linearGradient id="mp_g" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6E56AF"/>
-      <stop offset="100%" stop-color="#C4B2F8"/>
+      <stop offset="0%" stop-color="#7F3AED"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
     <linearGradient id="boss_g" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B85650"/>
-      <stop offset="100%" stop-color="#F0CD78"/>
+      <stop offset="0%" stop-color="#B8568C"/>
+      <stop offset="100%" stop-color="#EAD292"/>
     </linearGradient>
     <clipPath id="gm_clip"><rect x="0" y="0" width="1200" height="456" rx="14"/></clipPath>
     <clipPath id="ubel_av"><rect x="52" y="104" width="64" height="64" rx="8"/></clipPath>
@@ -876,36 +882,36 @@ export function buildGameSvg(st: ArenaState): string {
     <rect x="0" y="0" width="1200" height="456" fill="url(#gm_orb1)"/>
     <rect x="0" y="0" width="1200" height="456" fill="url(#gm_orb2)"/>
     <rect x="0" y="0" width="1200" height="456" fill="url(#gm_orb3)"/>
-    <polygon points="0,0 280,0 128,456 0,456" fill="#76C99A" fill-opacity="0.055"/>
-    <polygon points="944,0 1200,0 1200,320 1052,456" fill="#B399EE" fill-opacity="0.06"/>
-    <line x1="280" y1="0" x2="128" y2="456" stroke="#EBF9F2" stroke-opacity="0.11" stroke-width="0.8"/>
+    <polygon points="0,0 280,0 128,456 0,456" fill="#7F3AED" fill-opacity="0.09"/>
+    <polygon points="944,0 1200,0 1200,320 1052,456" fill="#34D399" fill-opacity="0.05"/>
+    <line x1="280" y1="0" x2="128" y2="456" stroke="#C4B5FD" stroke-opacity="0.16" stroke-width="0.8"/>
     <rect x="0" y="0" width="1200" height="456" fill="url(#gm_frost)"/>
     <line x1="18" y1="1.1" x2="760" y2="1.1" stroke="url(#gm_glint)" stroke-width="1.4"/>
     <!-- TOP DUNGEON EXPEDITION MAP & TELEMETRY BAR -->
-    <polygon points="40,28 45,33 40,38 35,33" fill="#D4A843"/>
-    <text x="56" y="38" class="svg-display" font-size="17" fill="#F4EFE6">THE KING’S TOMB: DUNGEON TRIAL</text>
+    <polygon points="40,28 45,33 40,38 35,33" fill="#C6FF34"/>
+    <text x="56" y="38" class="svg-display" font-size="17" fill="#F4F2EA">THE KING’S TOMB: DUNGEON TRIAL</text>
 
     <!-- 4-Chamber Dungeon Progression Nodes (x=428..758) -->
     ${mapSvg}
 
     <!-- Right Sibling Stats Parted by Vertical Hairlines -->
-    <text x="916" y="38" text-anchor="end" class="svg-folio" font-size="14" fill="#9CC084">${st.wins} Cleared</text>
-    <line x1="930" y1="22" x2="930" y2="42" stroke="#D4A843" stroke-opacity="0.28" stroke-width="1"/>
-    <text x="1046" y="38" text-anchor="end" class="svg-folio" font-size="14" fill="#E5C068">${st.grimoiresFound} Grimoires</text>
-    <line x1="1060" y1="22" x2="1060" y2="42" stroke="#D4A843" stroke-opacity="0.28" stroke-width="1"/>
-    <text x="1164" y="38" text-anchor="end" class="svg-folio" font-size="14" fill="#C8C2B4">Turn ${st.turn}</text>
+    <text x="916" y="38" text-anchor="end" class="svg-folio" font-size="14" fill="#C6FF34">${st.wins} Cleared</text>
+    <line x1="930" y1="22" x2="930" y2="42" stroke="#7F3AED" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="1046" y="38" text-anchor="end" class="svg-folio" font-size="14" fill="#EAD292">${st.grimoiresFound} Grimoires</text>
+    <line x1="1060" y1="22" x2="1060" y2="42" stroke="#7F3AED" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="1164" y="38" text-anchor="end" class="svg-folio" font-size="14" fill="#C4B5FD">Turn ${st.turn}</text>
 
-    <line x1="36" y1="56" x2="1164" y2="56" stroke="#D4A843" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="36" y1="56" x2="1164" y2="56" stroke="#7F3AED" stroke-opacity="0.32" stroke-width="1"/>
 
     <!-- ================================================================== -->
     <!-- COLUMN I: SPIEGEL SANCTUARY DUEL OR GRAND ENDING EPILOGUE           -->
     <!-- ================================================================== -->
-    <text x="40" y="80" class="svg-body" font-size="15" fill="${st.endingReached ? "#E5C068" : "#9CC084"}">${st.endingReached ? "I. Epilogue: Serie’s First-Class Ceremony" : "I. Spiegel Sanctuary Duel"}</text>
-    <text x="624" y="80" text-anchor="end" class="svg-folio" font-size="14" fill="${st.endingReached ? "#9CC084" : bossStateCol}">${st.endingReached ? "First-Class Privilege Awarded" : `Next intent: ${xmlEsc(bossIntent)}`}</text>
+    <text x="40" y="80" class="svg-body" font-size="15" fill="${st.endingReached ? "#EAD292" : "#C6FF34"}">${st.endingReached ? "I. Epilogue: Serie’s First-Class Ceremony" : "I. Spiegel Sanctuary Duel"}</text>
+    <text x="624" y="80" text-anchor="end" class="svg-folio" font-size="14" fill="${st.endingReached ? "#C6FF34" : bossStateCol}">${st.endingReached ? "First-Class Privilege Awarded" : `Next intent: ${xmlEsc(bossIntent)}`}</text>
 
     <!-- Smoked-Crystal Arena Stage -->
-    <rect x="40" y="92" width="584" height="162" rx="10" fill="#081414" fill-opacity="0.58" stroke="#E8F6EE" stroke-opacity="0.18" stroke-width="1"/>
-    <line x1="56" y1="92.8" x2="420" y2="92.8" stroke="#F2FBF6" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="40" y="92" width="584" height="162" rx="11" fill="url(#gm_pane_glass)" stroke="url(#gm_border)" stroke-width="1"/>
+    <line x1="56" y1="92.8" x2="420" y2="92.8" stroke="#FFFFFF" stroke-opacity="0.44" stroke-width="1.1"/>
 
     <!-- Ambient Dungeon Mana Particles -->
     ${renderAmbientParticles()}
@@ -1010,46 +1016,46 @@ export function buildGameSvg(st: ArenaState): string {
     <text x="524" y="276" class="svg-body" font-size="13" fill="#E5C068">${xmlEsc(hist[3] || "")}</text>
 
     <!-- Duel Chronicle Well (Smoked-Crystal Glass Pane, smart auto-fit prevents mid-word clipping) -->
-    <rect x="40" y="292" width="584" height="140" rx="10" fill="#081414" fill-opacity="0.56" stroke="#E8F6EE" stroke-opacity="0.18" stroke-width="1"/>
-    <line x1="56" y1="292.8" x2="420" y2="292.8" stroke="#F2FBF6" stroke-opacity="0.26" stroke-width="1"/>
+    <rect x="40" y="292" width="584" height="140" rx="11" fill="url(#gm_pane_glass)" stroke="url(#gm_border)" stroke-width="1"/>
+    <line x1="56" y1="292.8" x2="420" y2="292.8" stroke="#FFFFFF" stroke-opacity="0.44" stroke-width="1.1"/>
     <g clip-path="url(#duel_well_clip)">
-      <text x="56" y="316" class="svg-body" font-size="14" fill="#E5C068">Combat Chronicle &amp; Tactical Advisor</text>
-      <text x="56" y="344" class="svg-body" font-size="${fitWellText(st.duelLog1, 76, 100).size}" fill="#F4EFE6">${xmlEsc(fitWellText(st.duelLog1, 76, 100).text)}</text>
-      <text x="56" y="372" class="svg-folio" font-size="${fitWellText(st.duelLog2, 80, 104).size}" fill="#9CC084">${xmlEsc(fitWellText(st.duelLog2, 80, 104).text)}</text>
-      <line x1="56" y1="388" x2="608" y2="388" stroke="#E6F5ED" stroke-opacity="0.16" stroke-width="1"/>
-      <text x="56" y="412" class="svg-folio" font-size="${fitWellText(tipText, 80, 104).size}" fill="#E5C068">${xmlEsc(fitWellText(tipText, 80, 104).text)}</text>
+      <text x="56" y="316" class="svg-body" font-size="14" fill="#EAD292">Combat Chronicle &amp; Tactical Advisor</text>
+      <text x="56" y="344" class="svg-body" font-size="${fitWellText(st.duelLog1, 76, 100).size}" fill="#F4F2EA">${xmlEsc(fitWellText(st.duelLog1, 76, 100).text)}</text>
+      <text x="56" y="372" class="svg-folio" font-size="${fitWellText(st.duelLog2, 80, 104).size}" fill="#C6FF34">${xmlEsc(fitWellText(st.duelLog2, 80, 104).text)}</text>
+      <line x1="56" y1="388" x2="608" y2="388" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
+      <text x="56" y="412" class="svg-folio" font-size="${fitWellText(tipText, 80, 104).size}" fill="#EAD292">${xmlEsc(fitWellText(tipText, 80, 104).text)}</text>
     </g>
 
     <!-- Master Vertical Hairline Divider -->
-    <line x1="648" y1="70" x2="648" y2="432" stroke="#D4A843" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="648" y1="70" x2="648" y2="432" stroke="#7F3AED" stroke-opacity="0.32" stroke-width="1"/>
 
     <!-- ================================================================== -->
     <!-- COLUMN II: RELIQUARY APPRAISAL (x=672..1164)                        -->
     <!-- ================================================================== -->
-    <text x="672" y="80" class="svg-body" font-size="15" fill="#E5C068">II. Frieren’s Reliquary Roulette</text>
-    <text x="1164" y="80" text-anchor="end" class="svg-folio" font-size="14" fill="#9CC084">2 Grimoires, 1 Mimic Trap per turn</text>
+    <text x="672" y="80" class="svg-body" font-size="15" fill="#EAD292">II. Frieren’s Reliquary Roulette</text>
+    <text x="1164" y="80" text-anchor="end" class="svg-folio" font-size="14" fill="#C6FF34">2 Grimoires, 1 Mimic Trap per turn</text>
 
     ${renderReliquaryColumn(748, 102, "I", "West Coffer", st.chests[0], st.lastChestIdx === 0, 0)}
-    <line x1="832" y1="106" x2="832" y2="242" stroke="#D4A843" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="832" y1="106" x2="832" y2="242" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
     ${renderReliquaryColumn(918, 102, "II", "Sanctum Coffer", st.chests[1], st.lastChestIdx === 1, 1)}
-    <line x1="1002" y1="106" x2="1002" y2="242" stroke="#D4A843" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="1002" y1="106" x2="1002" y2="242" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
     ${renderReliquaryColumn(1086, 102, "III", "East Coffer", st.chests[2], st.lastChestIdx === 2, 2)}
 
     <!-- Equipped Relic & Collection Strip -->
-    <line x1="672" y1="254" x2="1164" y2="254" stroke="#D4A843" stroke-opacity="0.22" stroke-width="1"/>
-    <text x="672" y="276" class="svg-folio" font-size="13.5" fill="#8E887A">Attuned relic:</text>
-    <text x="760" y="276" class="svg-body" font-size="14" fill="#E5C068">${xmlEsc(st.activeRelic || "Blue Moon Blossom (+8 MP/turn)")}</text>
-    <text x="1164" y="276" text-anchor="end" class="svg-folio" font-size="13.5" fill="#9CC084">${st.relicCount || 3} Folios Collected</text>
+    <line x1="672" y1="254" x2="1164" y2="254" stroke="#7F3AED" stroke-opacity="0.26" stroke-width="1"/>
+    <text x="672" y="276" class="svg-folio" font-size="13.5" fill="#9E97B5">Attuned relic:</text>
+    <text x="760" y="276" class="svg-body" font-size="14" fill="#EAD292">${xmlEsc(st.activeRelic || "Blue Moon Blossom (+8 MP/turn)")}</text>
+    <text x="1164" y="276" text-anchor="end" class="svg-folio" font-size="13.5" fill="#C6FF34">${st.relicCount || 3} Folios Collected</text>
 
     <!-- Reliquary Appraisal Well (Smoked-Crystal Glass Pane, smart auto-fit prevents mid-word clipping) -->
-    <rect x="672" y="292" width="492" height="140" rx="10" fill="#081414" fill-opacity="0.56" stroke="#E8F6EE" stroke-opacity="0.18" stroke-width="1"/>
-    <line x1="688" y1="292.8" x2="1010" y2="292.8" stroke="#F2FBF6" stroke-opacity="0.26" stroke-width="1"/>
+    <rect x="672" y="292" width="492" height="140" rx="11" fill="url(#gm_pane_glass)" stroke="url(#gm_border)" stroke-width="1"/>
+    <line x1="688" y1="292.8" x2="1010" y2="292.8" stroke="#FFFFFF" stroke-opacity="0.44" stroke-width="1.1"/>
     <g clip-path="url(#chest_well_clip)">
-      <text x="688" y="316" class="svg-body" font-size="14" fill="#B399EE">Reliquary Appraisal Ledger</text>
-      <text x="688" y="344" class="svg-body" font-size="${fitWellText(st.chestLog1, 66, 86).size}" fill="#F4EFE6">${xmlEsc(fitWellText(st.chestLog1, 66, 86).text)}</text>
-      <text x="688" y="372" class="svg-folio" font-size="${fitWellText(st.chestLog2, 68, 88).size}" fill="#C8C2B4">${xmlEsc(fitWellText(st.chestLog2, 68, 88).text)}</text>
-      <line x1="688" y1="388" x2="1148" y2="388" stroke="#E6F5ED" stroke-opacity="0.16" stroke-width="1"/>
-      <text x="688" y="412" class="svg-folio" font-size="${fitWellText(`Resonance: ${st.activeRelicEffect || "Regenerates +8 MP after every turn."}`, 68, 88).size}" fill="#9CC084">${xmlEsc(fitWellText(`Resonance: ${st.activeRelicEffect || "Regenerates +8 MP after every turn."}`, 68, 88).text)}</text>
+      <text x="688" y="316" class="svg-body" font-size="14" fill="#C4B5FD">Reliquary Appraisal Ledger</text>
+      <text x="688" y="344" class="svg-body" font-size="${fitWellText(st.chestLog1, 66, 86).size}" fill="#F4F2EA">${xmlEsc(fitWellText(st.chestLog1, 66, 86).text)}</text>
+      <text x="688" y="372" class="svg-folio" font-size="${fitWellText(st.chestLog2, 68, 88).size}" fill="#D5CFE6">${xmlEsc(fitWellText(st.chestLog2, 68, 88).text)}</text>
+      <line x1="688" y1="388" x2="1148" y2="388" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
+      <text x="688" y="412" class="svg-folio" font-size="${fitWellText(`Resonance: ${st.activeRelicEffect || "Regenerates +8 MP after every turn."}`, 68, 88).size}" fill="#C6FF34">${xmlEsc(fitWellText(`Resonance: ${st.activeRelicEffect || "Regenerates +8 MP after every turn."}`, 68, 88).text)}</text>
     </g>
   </g>
   <rect x="0.6" y="0.6" width="1198.8" height="454.8" rx="13.4" fill="none" stroke="url(#gm_border)" stroke-width="1.2"/>
@@ -1091,26 +1097,26 @@ function buildInteractiveConsoleHtml(svgContent: string, st: ArenaState): string
     /* critique: focus=the live crystal-framed SVG combat and reliquary board with visualization focus meter | hierarchy=status header -> frosted SVG stage -> visualization timing meter -> 6 translucent crystal spell and coffer controls | restraint=two static atmospheric emerald-gold blooms behind frosted smoked-glass panes with top specular bevels */
     /* Hallmark · dismissed 29 · semi-glass fantasy theme explicitly requested by user, using tinted emerald-slate frosted panes over two static atmospheric blooms */
     :root {
-      --color-paper: #081213;
-      --color-paper-2: rgba(15, 31, 30, 0.70);
-      --color-paper-3: rgba(22, 44, 42, 0.80);
-      --color-glass-rim: rgba(232, 246, 238, 0.22);
-      --color-glass-top: rgba(242, 251, 246, 0.20);
-      --color-bloom-emerald: rgba(69, 212, 150, 0.14);
-      --color-bloom-gold: rgba(229, 192, 104, 0.11);
+      --color-paper: #04050A;
+      --color-paper-2: rgba(13, 10, 28, 0.62);
+      --color-paper-3: rgba(22, 16, 44, 0.72);
+      --color-glass-rim: rgba(196, 181, 253, 0.34);
+      --color-glass-top: rgba(255, 255, 255, 0.30);
+      --color-bloom-emerald: rgba(52, 211, 153, 0.16);
+      --color-bloom-gold: rgba(127, 58, 237, 0.24);
       --color-ink: #F4F2EA;
-      --color-ink-2: #CED6D0;
-      --color-muted: #93A09A;
-      --color-rule: rgba(226, 245, 234, 0.18);
-      --color-rule-strong: rgba(141, 212, 168, 0.36);
-      --color-accent: #7EE8B2;
-      --color-accent-ink: #081213;
-      --color-focus: #F0CD78;
-      --color-gold: #F0CD78;
-      --color-amethyst: #C4B2F8;
-      --color-azure: #7DA8E6;
-      --color-terracotta: #D4886A;
-      --color-shadow: rgba(4, 11, 12, 0.56);
+      --color-ink-2: #D5CFE6;
+      --color-muted: #9E97B5;
+      --color-rule: rgba(196, 181, 253, 0.22);
+      --color-rule-strong: rgba(198, 255, 52, 0.40);
+      --color-accent: #C6FF34;
+      --color-accent-ink: #04050A;
+      --color-focus: #EAD292;
+      --color-gold: #EAD292;
+      --color-amethyst: #A855F7;
+      --color-azure: #34D399;
+      --color-terracotta: #E07A9A;
+      --color-shadow: rgba(3, 2, 10, 0.66);
       --font-display: 'Cinzel', Georgia, serif;
       --font-body: 'Cormorant', Georgia, serif;
       --font-italic: 'CormorantItalic', Georgia, serif;
