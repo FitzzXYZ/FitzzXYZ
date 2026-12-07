@@ -9,10 +9,9 @@
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0"/>
     </linearGradient>
-  <linearGradient id="fx_pill_shn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/><stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/></linearGradient><clipPath id="fx_pill_clip"><rect x="0" y="0" width="148" height="32" rx="10"/></clipPath></defs>
+  </defs>
   <rect x="0.5" y="0.5" width="147" height="31" rx="9" fill="url(#bg_glass)" stroke="#7F3AED" stroke-opacity="0.58" stroke-width="1"/>
   <rect x="1.5" y="1.2" width="145" height="14" rx="7.5" fill="url(#bg_top)"/>
   <circle cx="19" cy="16" r="4" fill="#C6FF34"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/></circle><circle cx="19" cy="16" r="7" fill="none" stroke="#C6FF34" stroke-width="1"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0;0.7" dur="2s" repeatCount="indefinite"/></circle>
   <text x="34" y="20.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12.5" font-weight="600" fill="#F4F2EA">Live <tspan fill="#C4B5FD" font-weight="500">· 07 Dec 2026</tspan></text>
-<!-- MOTION_FX_V4 --><g clip-path="url(#fx_pill_clip)" pointer-events="none"><g transform="skewX(-22)"><rect x="-55" y="-2" width="42" height="36" fill="url(#fx_pill_shn)"><animate attributeName="x" values="-55;193;193" keyTimes="0;0.42;1" dur="5.6s" repeatCount="indefinite"/></rect></g></g>
 </svg>
