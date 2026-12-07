@@ -279,6 +279,9 @@ export function buildClockSvg(tz = "Asia/Jakarta"): string {
       <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="clk_clip"><rect x="0" y="0" width="1200" height="188" rx="14"/></clipPath>
+    <clipPath id="clk_p1"><rect x="18" y="14" width="188" height="160" rx="13"/></clipPath>
+    <clipPath id="clk_p2"><rect x="216" y="14" width="342" height="160" rx="13"/></clipPath>
+    <clipPath id="clk_p3"><rect x="570" y="14" width="612" height="160" rx="13"/></clipPath>
     <clipPath id="dial_clip"><circle cx="112" cy="94" r="64"/></clipPath>
     <clipPath id="arc_trav_clip"><rect x="876" y="30" width="${(280 * t).toFixed(1)}" height="104"/></clipPath>
     <style>
@@ -316,32 +319,52 @@ export function buildClockSvg(tz = "Asia/Jakarta"): string {
     <line x1="18" y1="1.1" x2="920" y2="1.1" stroke="url(#clk_glint)" stroke-width="1.5"/>
 
     <!-- Rising Übel Emerald & Violet Mana Motes Behind Glass -->
-    <circle cx="198" cy="176" r="1.7" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="176;20" dur="8.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="8.0s" repeatCount="indefinite"/></circle>
-    <circle cx="564" cy="178" r="1.9" fill="#34D399" opacity="0"><animate attributeName="cy" values="178;18" dur="9.0s" begin="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.74;0" dur="9.0s" begin="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="852" cy="174" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="174;22" dur="7.6s" begin="4.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="7.6s" begin="4.1s" repeatCount="indefinite"/></circle>
-    <circle cx="1172" cy="172" r="1.5" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="172;24" dur="8.5s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.72;0" dur="8.5s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="198" cy="176" r="1.7" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="176;20" dur="6.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.88;0" dur="6.8s" repeatCount="indefinite"/></circle>
+    <circle cx="384" cy="174" r="1.5" fill="#A855F7" opacity="0"><animate attributeName="cy" values="174;24" dur="7.2s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="7.2s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="564" cy="178" r="1.9" fill="#34D399" opacity="0"><animate attributeName="cy" values="178;18" dur="7.8s" begin="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="7.8s" begin="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="712" cy="172" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="172;20" dur="6.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.80;0" dur="6.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="852" cy="174" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="174;22" dur="7.0s" begin="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="7.0s" begin="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1172" cy="172" r="1.5" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="172;24" dur="7.4s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="7.4s" begin="1.1s" repeatCount="indefinite"/></circle>
 
     <!-- Floating Frosted Crystal Pane I: Übel Sapphire Astrolabe Watch -->
     <rect x="18" y="16" width="188" height="160" rx="13" fill="#020108" fill-opacity="0.46"/>
-    <rect x="18" y="14" width="188" height="160" rx="13" fill="url(#clk_pane_glass)" stroke="url(#clk_border)" stroke-width="1.1"/>
+    <g clip-path="url(#clk_p1)">
+      <rect x="18" y="14" width="188" height="160" fill="url(#clk_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="-120" y="10" width="90" height="170" fill="url(#clk_sheen)" opacity="0.55"><animate attributeName="x" values="-120;290;290" keyTimes="0;0.34;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="8.4s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="18" y="14" width="188" height="160" rx="13" fill="none" stroke="url(#clk_border)" stroke-width="1.1"/>
     <rect x="19" y="15" width="186" height="158" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.7"/>
     <line x1="34" y1="14.9" x2="180" y2="14.9" stroke="url(#pane_bevel)" stroke-width="1.4"/>
+    <rect x="24" y="14.2" width="38" height="1.6" rx="0.8" fill="#C6FF34" opacity="0.85"><animate attributeName="x" values="24;160;24" dur="5.8s" repeatCount="indefinite"/></rect>
 
     <!-- Floating Frosted Crystal Pane II: Digital Readout & Live Sync -->
     <rect x="216" y="16" width="342" height="160" rx="13" fill="#020108" fill-opacity="0.46"/>
-    <rect x="216" y="14" width="342" height="160" rx="13" fill="url(#clk_pane_glass)" stroke="url(#clk_border)" stroke-width="1.1"/>
+    <g clip-path="url(#clk_p2)">
+      <rect x="216" y="14" width="342" height="160" fill="url(#clk_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="110" y="10" width="120" height="170" fill="url(#clk_sheen)" opacity="0.58"><animate attributeName="x" values="110;660;660" keyTimes="0;0.36;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="9.2s" begin="1.5s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="216" y="14" width="342" height="160" rx="13" fill="none" stroke="url(#clk_border)" stroke-width="1.1"/>
     <rect x="217" y="15" width="340" height="158" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.7"/>
     <line x1="232" y1="14.9" x2="500" y2="14.9" stroke="url(#pane_bevel)" stroke-width="1.4"/>
+    <rect x="228" y="14.2" width="60" height="1.6" rx="0.8" fill="#FFFFFF" opacity="0.75"><animate attributeName="x" values="228;490;228" dur="6.4s" begin="0.8s" repeatCount="indefinite"/></rect>
 
     <!-- Floating Frosted Crystal Pane III: Sympathy Chronicle & Astral Meridian -->
     <rect x="570" y="16" width="612" height="160" rx="13" fill="#020108" fill-opacity="0.46"/>
-    <rect x="570" y="14" width="612" height="160" rx="13" fill="url(#clk_pane_glass)" stroke="url(#clk_border)" stroke-width="1.1"/>
+    <g clip-path="url(#clk_p3)">
+      <rect x="570" y="14" width="612" height="160" fill="url(#clk_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="460" y="10" width="150" height="170" fill="url(#clk_sheen)" opacity="0.52"><animate attributeName="x" values="460;1320;1320" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="10.4s" begin="3.0s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="570" y="14" width="612" height="160" rx="13" fill="none" stroke="url(#clk_border)" stroke-width="1.1"/>
     <rect x="571" y="15" width="610" height="158" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.7"/>
     <line x1="588" y1="14.9" x2="1080" y2="14.9" stroke="url(#pane_bevel)" stroke-width="1.4"/>
+    <rect x="584" y="14.2" width="84" height="1.6" rx="0.8" fill="#C4B5FD" opacity="0.80"><animate attributeName="x" values="584;1090;584" dur="7.2s" begin="1.8s" repeatCount="indefinite"/></rect>
     <circle cx="112" cy="94" r="96" fill="none" stroke="#7F3AED" stroke-opacity="0.18" stroke-width="1"/>
-    <circle cx="112" cy="94" r="73" fill="none" stroke="#C6FF34" stroke-opacity="0.42" stroke-width="1" stroke-dasharray="3 6">
-      <animateTransform attributeName="transform" type="rotate" from="0 112 94" to="360 112 94" dur="80s" repeatCount="indefinite"/>
-    </circle>
+    <g>
+      <circle cx="112" cy="94" r="73" fill="none" stroke="#C6FF34" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 6"/>
+      <polygon points="112,18 115,21 112,24 109,21" fill="#C6FF34"/>
+      <polygon points="112,164 115,167 112,170 109,167" fill="#34D399"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 112 94" to="360 112 94" dur="42s" repeatCount="indefinite"/>
+    </g>
     <circle cx="112" cy="94" r="68" fill="#05040D" stroke="#9D6BFF" stroke-opacity="0.82" stroke-width="1.6"/>
     <circle cx="112" cy="94" r="64.5" fill="url(#dial_grad)" stroke="#34D399" stroke-opacity="0.46" stroke-width="0.9"/>
     <circle cx="112" cy="94" r="53.5" fill="none" stroke="#C4B5FD" stroke-opacity="0.24" stroke-width="0.6"/>
@@ -393,9 +416,21 @@ export function buildClockSvg(tz = "Asia/Jakarta"): string {
     </g>
 
     <circle cx="232" cy="36" r="3.4" fill="#C6FF34">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="232" cy="36" r="3.4" fill="none" stroke="#C6FF34" stroke-width="1">
+      <animate attributeName="r" values="3.4;10;3.4" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.75;0;0.75" dur="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="244" y="40" class="cinzel" font-size="10.4" fill="#C4B5FD" letter-spacing="1.1">ÜBEL HOROLOGIUM · ${safeTz.toUpperCase()}</text>
+    <!-- Live Resonance Mini Equalizer inside Pane II -->
+    <g fill="#34D399" opacity="0.88">
+      <rect x="506" y="34" width="2.8" height="8" rx="1.4"><animate attributeName="height" values="4;12;5;10;4" dur="0.9s" repeatCount="indefinite"/><animate attributeName="y" values="38;30;37;32;38" dur="0.9s" repeatCount="indefinite"/></rect>
+      <rect x="512" y="32" width="2.8" height="10" rx="1.4" fill="#C6FF34"><animate attributeName="height" values="10;4;13;6;10" dur="1.1s" repeatCount="indefinite"/><animate attributeName="y" values="32;38;29;36;32" dur="1.1s" repeatCount="indefinite"/></rect>
+      <rect x="518" y="35" width="2.8" height="7" rx="1.4" fill="#9D6BFF"><animate attributeName="height" values="5;12;4;11;5" dur="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="37;30;38;31;37" dur="0.8s" repeatCount="indefinite"/></rect>
+      <rect x="524" y="33" width="2.8" height="9" rx="1.4" fill="#C6FF34"><animate attributeName="height" values="9;3;11;7;9" dur="1.0s" repeatCount="indefinite"/><animate attributeName="y" values="33;39;31;35;33" dur="1.0s" repeatCount="indefinite"/></rect>
+      <rect x="530" y="34" width="2.8" height="8" rx="1.4"><animate attributeName="height" values="4;11;6;12;4" dur="1.2s" repeatCount="indefinite"/><animate attributeName="y" values="38;31;36;30;38" dur="1.2s" repeatCount="indefinite"/></rect>
+    </g>
 
     <rect x="232" y="54" width="310" height="74" rx="11" fill="url(#clk_well_glass)" stroke="#C4B5FD" stroke-opacity="0.28" stroke-width="0.9"/>
     <line x1="246" y1="54.8" x2="480" y2="54.8" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1"/>
@@ -425,7 +460,9 @@ export function buildClockSvg(tz = "Asia/Jakarta"): string {
       <animate attributeName="opacity" values="1;0.25;1" dur="1s" repeatCount="indefinite"/>
     </g>
 
-    <rect x="376" y="62" width="56" height="46" rx="7" fill="url(#cell_bg)" stroke="#C6FF34" stroke-opacity="0.48" stroke-width="1"/>
+    <rect x="376" y="62" width="56" height="46" rx="7" fill="url(#cell_bg)" stroke="#C6FF34" stroke-opacity="0.52" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.36;0.96;0.36" dur="1s" repeatCount="indefinite"/>
+    </rect>
     <line x1="382" y1="62.7" x2="426" y2="62.7" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="0.8"/>
     <line x1="404" y1="66" x2="404" y2="104" stroke="#C6FF34" stroke-opacity="0.18" stroke-width="0.8"/>
     ${secTensSvg}
@@ -460,6 +497,9 @@ export function buildClockSvg(tz = "Asia/Jakarta"): string {
     <path d="M 876 126 Q 1016 40 1156 126 Z" fill="url(#arc_fill)"/>
     <path d="M 876 126 Q 1016 40 1156 126" fill="none" stroke="#9D6BFF" stroke-opacity="0.46" stroke-width="1.4" stroke-dasharray="4 4"/>
     <path d="M 876 126 Q 1016 40 1156 126" fill="none" stroke="url(#arc_prog)" stroke-width="2.4" clip-path="url(#arc_trav_clip)"/>
+    <path d="M 876 126 Q 1016 40 1156 126" fill="none" stroke="#F4F2EA" stroke-opacity="0.82" stroke-width="2.0" stroke-dasharray="38 280" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="318" to="0" dur="3.4s" repeatCount="indefinite"/>
+    </path>
 
     <line x1="${orbX}" y1="${orbY}" x2="${orbX}" y2="126" stroke="${phaseCol}" stroke-opacity="0.58" stroke-width="1" stroke-dasharray="2 2"/>
 

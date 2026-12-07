@@ -1,15 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="100%" height="100%" role="img" aria-label="Interactive Dungeon Trial &amp; Polyglot Telemetry">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="100%" height="100%" role="img" aria-label="Live Serverless Runtimes &amp; Codebase Telemetry">
   <defs>
     <linearGradient id="sh_03_line" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#C6FF34" stop-opacity="0.72"/>
       <stop offset="52%" stop-color="#7F3AED" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="sh_03_bolt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C6FF34" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
+    </linearGradient>
     <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
   </defs>
-  <rect x="0.5" y="6.5" width="34" height="27" rx="8" fill="#06050F" fill-opacity="0.90" stroke="#C6FF34" stroke-opacity="0.68" stroke-width="1"/>
+  <rect x="0.5" y="6.5" width="34" height="27" rx="8" fill="#06050F" fill-opacity="0.90" stroke="#C6FF34" stroke-opacity="0.68" stroke-width="1">
+    <animate attributeName="stroke-opacity" values="0.45;0.98;0.45" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
   <text x="17.5" y="24" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#C6FF34">03</text>
-  <text x="46" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#F4F2EA">Interactive Dungeon Trial &amp; Polyglot Telemetry</text>
-  <text x="1196" y="24" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="13.5" fill="#C4B5FD">Live TypeScript Game Engine · Go Telemetry Ledger · Rust Combat Oracle</text>
+  <text x="46" y="25" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#F4F2EA">Live Serverless Runtimes &amp; Codebase Telemetry</text>
+  <text x="1196" y="24" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="13.5" fill="#C4B5FD">Interactive Dungeon Trial · Go Ledger · Rust Oracle · Verified LOC &amp; Activity</text>
   <line x1="0" y1="38.5" x2="1200" y2="38.5" stroke="url(#sh_03_line)" stroke-width="1.2"/>
+  <rect x="-120" y="37.6" width="120" height="2.0" rx="1" fill="url(#sh_03_bolt)">
+    <animate attributeName="x" values="-120;1240;1240" keyTimes="0;0.46;1" dur="4.6s" repeatCount="indefinite"/>
+  </rect>
 </svg>

@@ -251,6 +251,8 @@ func RenderSVG(rep TelemetryReport) string {
       <stop offset="100%%" stop-color="#F4F2EA" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="go_clip"><rect x="0" y="0" width="1200" height="184" rx="14"/></clipPath>
+    <clipPath id="go_p1"><rect x="20" y="46" width="414" height="124" rx="12"/></clipPath>
+    <clipPath id="go_p2"><rect x="448" y="46" width="732" height="124" rx="12"/></clipPath>
     <clipPath id="go_b1"><rect x="472" y="79" width="%d" height="6" rx="3"/></clipPath>
     <clipPath id="go_b2"><rect x="472" y="118" width="%d" height="6" rx="3"/></clipPath>
     <clipPath id="go_b3"><rect x="472" y="157" width="%d" height="6" rx="3"/></clipPath>
@@ -274,10 +276,12 @@ func RenderSVG(rep TelemetryReport) string {
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_orb1)"/>
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_orb2)"/>
     <!-- Subtle Atmospheric Übel-Tinted Horizon Silhouette Behind Frosted Panes -->
-    <path d="M 0 184 L 0 132 Q 160 88 330 122 T 680 104 T 1020 126 L 1200 96 L 1200 184 Z" fill="#1F123A" fill-opacity="0.46"/>
+    <path d="M 0 184 L 0 132 Q 160 88 330 122 T 680 104 T 1020 126 L 1200 96 L 1200 184 Z" fill="#1F123A" fill-opacity="0.46"><animate attributeName="fill-opacity" values="0.34;0.58;0.34" dur="7.5s" repeatCount="indefinite"/></path>
     <path d="M 0 184 L 0 152 Q 220 116 470 144 T 910 128 L 1200 142 L 1200 184 Z" fill="#0B091A" fill-opacity="0.62"/>
-    <circle cx="441" cy="172" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="172;24" dur="8.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.76;0" dur="8.2s" repeatCount="indefinite"/></circle>
-    <circle cx="812" cy="174" r="1.5" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="174;26" dur="9.4s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.74;0" dur="9.4s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="248" cy="176" r="1.7" fill="#34D399" opacity="0"><animate attributeName="cy" values="176;22" dur="6.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="441" cy="172" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="172;24" dur="6.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.86;0" dur="6.4s" repeatCount="indefinite"/></circle>
+    <circle cx="812" cy="174" r="1.5" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="174;26" dur="7.2s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.84;0" dur="7.2s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1092" cy="176" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="176;20" dur="6.6s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="6.6s" begin="0.5s" repeatCount="indefinite"/></circle>
     <polygon points="0,0 260,0 144,184 0,184" fill="#7F3AED" fill-opacity="0.09"/>
     <polygon points="940,0 1200,0 1200,184 1044,184" fill="#34D399" fill-opacity="0.055"/>
     <rect x="0" y="0" width="1200" height="184" fill="url(#go_frost)"/>
@@ -291,9 +295,16 @@ func RenderSVG(rep TelemetryReport) string {
 
     <!-- Floating Frosted Glass Pane I (Left 35%% Victory Anchor) -->
     <rect x="20" y="48" width="414" height="124" rx="12" fill="#020108" fill-opacity="0.46"/>
-    <rect x="20" y="46" width="414" height="124" rx="12" fill="url(#go_pane_glass)" stroke="url(#go_rim)" stroke-width="1.05"/>
+    <g clip-path="url(#go_p1)">
+      <rect x="20" y="46" width="414" height="124" fill="url(#go_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="-140" y="40" width="110" height="140" fill="url(#go_shimmer)" opacity="0.24"><animate attributeName="x" values="-140;540;540" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="7.6s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="20" y="46" width="414" height="124" rx="12" fill="none" stroke="url(#go_rim)" stroke-width="1.05"/>
     <line x1="34" y1="46.8" x2="310" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.2"/>
-    <text x="36" y="70" class="t-body" font-size="13.5" fill="#C6FF34">Chambers cleared across all visitors</text>
+    <rect x="32" y="46" width="54" height="1.5" rx="0.7" fill="#C6FF34" opacity="0.82"><animate attributeName="x" values="32;366;32" dur="5.8s" repeatCount="indefinite"/></rect>
+    <circle cx="42" cy="65.5" r="3" fill="#C6FF34"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="42" cy="65.5" r="3" fill="none" stroke="#C6FF34" stroke-width="0.9"><animate attributeName="r" values="3;9;3" dur="2.0s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.75;0;0.75" dur="2.0s" repeatCount="indefinite"/></circle>
+    <text x="52" y="70" class="t-body" font-size="13.5" fill="#C6FF34">Chambers cleared across all visitors</text>
     <text x="36" y="114" class="t-num" font-size="42" fill="#F4F2EA">%d</text>
     <text x="132" y="103" class="t-it" font-size="15.5" fill="#EAD292">%s</text>
     <text x="132" y="120" class="t-body" font-size="13" fill="#D5CFE6">Relic: %s</text>
@@ -304,25 +315,30 @@ func RenderSVG(rep TelemetryReport) string {
 
     <!-- Floating Frosted Glass Pane II (Right 61%% Comparative Ledger) -->
     <rect x="448" y="48" width="732" height="124" rx="12" fill="#020108" fill-opacity="0.46"/>
-    <rect x="448" y="46" width="732" height="124" rx="12" fill="url(#go_pane_glass)" stroke="url(#go_rim)" stroke-width="1.05"/>
+    <g clip-path="url(#go_p2)">
+      <rect x="448" y="46" width="732" height="124" fill="url(#go_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="290" y="40" width="140" height="140" fill="url(#go_shimmer)" opacity="0.22"><animate attributeName="x" values="290;1290;1290" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="8.8s" begin="1.8s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="448" y="46" width="732" height="124" rx="12" fill="none" stroke="url(#go_rim)" stroke-width="1.05"/>
     <line x1="464" y1="46.8" x2="920" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="462" y="46" width="82" height="1.5" rx="0.7" fill="#C4B5FD" opacity="0.80"><animate attributeName="x" values="462;1086;462" dur="6.8s" begin="0.9s" repeatCount="indefinite"/></rect>
     <text x="472" y="71" class="t-body" font-size="14" fill="#F4F2EA">Authentic grimoire discoveries</text>
     <text x="1156" y="71" text-anchor="end" class="t-mono" font-size="12" fill="#C6FF34">%.1f%% (%d found)</text>
     <rect x="472" y="79" width="684" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
     <rect x="472" y="79" width="%d" height="6" rx="3" fill="#C6FF34"/>
-    <g clip-path="url(#go_b1)"><rect x="380" y="78" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.45;1" dur="6.8s" repeatCount="indefinite"/></rect></g>
+    <g clip-path="url(#go_b1)"><rect x="380" y="78" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.55;1" dur="4.2s" repeatCount="indefinite"/></rect></g>
 
     <text x="472" y="110" class="t-body" font-size="14" fill="#F4F2EA">Mimic trap encounters <tspan class="t-it" font-size="13" fill="#C4B5FD">(Frieren claims 99%% safe)</tspan></text>
     <text x="1156" y="110" text-anchor="end" class="t-mono" font-size="12" fill="#C4B5FD">%.1f%% (%d traps)</text>
     <rect x="472" y="118" width="684" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
     <rect x="472" y="118" width="%d" height="6" rx="3" fill="#7F3AED"/>
-    <g clip-path="url(#go_b2)"><rect x="380" y="117" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.45;1" dur="7.4s" begin="1.4s" repeatCount="indefinite"/></rect></g>
+    <g clip-path="url(#go_b2)"><rect x="380" y="117" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.55;1" dur="4.6s" begin="1.1s" repeatCount="indefinite"/></rect></g>
 
     <text x="472" y="149" class="t-body" font-size="14" fill="#F4F2EA">Spiegel boss integrity <tspan class="t-it" font-size="13" fill="#D5CFE6">— %s</tspan></text>
     <text x="1156" y="149" text-anchor="end" class="t-mono" font-size="12" fill="#34D399">%d / %d HP</text>
     <rect x="472" y="157" width="684" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
     <rect x="472" y="157" width="%d" height="6" rx="3" fill="#34D399"/>
-    <g clip-path="url(#go_b3)"><rect x="380" y="156" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.45;1" dur="7.0s" begin="2.8s" repeatCount="indefinite"/></rect></g>
+    <g clip-path="url(#go_b3)"><rect x="380" y="156" width="96" height="8" fill="url(#go_shimmer)"><animate attributeName="x" values="380;1180;1180" keyTimes="0;0.55;1" dur="4.4s" begin="2.2s" repeatCount="indefinite"/></rect></g>
   </g>
   <rect x="0.6" y="0.6" width="1198.8" height="182.8" rx="13.4" fill="none" stroke="url(#go_rim)" stroke-width="1.2"/>
 </svg>`,

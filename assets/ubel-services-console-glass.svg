@@ -30,8 +30,8 @@
     </linearGradient>
     <linearGradient id="sv_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#DDD6FE" stop-opacity="0"/>
-      <stop offset="46%" stop-color="#F4F2EA" stop-opacity="0.11"/>
-      <stop offset="54%" stop-color="#C6FF34" stop-opacity="0.07"/>
+      <stop offset="44%" stop-color="#F4F2EA" stop-opacity="0.18"/>
+      <stop offset="56%" stop-color="#C6FF34" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0"/>
     </linearGradient>
     <style>
@@ -55,8 +55,9 @@
 
     <g clip-path="url(#sv_pane)">
       <rect x="22" y="16" width="1156" height="232" fill="#06050F" fill-opacity="0.72"/>
-      <g transform="skewX(-22)"><rect x="-408" y="6" width="370" height="252" fill="url(#sv_sheen)"><animate attributeName="x" values="-408;1268;1268" keyTimes="0;0.28;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="22.0s" begin="2.0s" repeatCount="indefinite"/></rect></g>
+      <g transform="skewX(-22)"><rect x="-431" y="6" width="393" height="252" fill="url(#sv_sheen)"><animate attributeName="x" values="-431;1268;1268" keyTimes="0;0.42;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="8.3s" begin="1.2s" repeatCount="indefinite"/></rect></g>
       <line x1="40" y1="16.9" x2="960" y2="16.9" stroke="#F4F2EA" stroke-opacity="0.44" stroke-width="1.2"/>
+      <circle cx="68.0" cy="240.0" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="240.0;28.0" dur="6.4s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.4s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="348.0" cy="242.0" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="242.0;30.0" dur="7.0s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="7.0s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="628.0" cy="240.0" r="1.7" fill="#EAD292" opacity="0"><animate attributeName="cy" values="240.0;28.0" dur="6.8s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.8s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="910.0" cy="242.0" r="1.6" fill="#34D399" opacity="0"><animate attributeName="cy" values="242.0;30.0" dur="7.2s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="7.2s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="1142.0" cy="238.0" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="238.0;28.0" dur="6.5s" begin="2.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.5s" begin="2.9s" repeatCount="indefinite"/></circle>
 
       <text x="46" y="42" class="sv-m" font-size="10" letter-spacing="0.8" fill="#C6FF34">PORTFOLIO CHAPTER IV · ENGINEERING CAPABILITIES &amp; PUBLIC ACCESS</text>
       <text x="1154" y="42" text-anchor="end" class="sv-i" font-size="13.8" fill="#EAD292">Click any badge below to inspect live code &amp; demos</text>

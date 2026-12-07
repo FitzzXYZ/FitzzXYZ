@@ -42,11 +42,12 @@
       <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="loc_clip"><rect x="0" y="0" width="1200" height="456" rx="14"/></clipPath>
+    <clipPath id="loc_pane_clip"><rect x="28" y="68" width="1144" height="362" rx="11"/></clipPath>
     <clipPath id="loc_bar_clip"><rect x="56.0" y="186" width="1088.0" height="16" rx="8"/></clipPath>
     <linearGradient id="loc_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F4EFE6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F4EFE6" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#F4EFE6" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F4F2EA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F4F2EA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F4F2EA" stop-opacity="0"/>
     </linearGradient>
     <style>
       @font-face {
@@ -111,73 +112,80 @@
     <line x1="36" y1="54" x2="1164" y2="54" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
 
     <rect x="28" y="68" width="1144" height="362" rx="11" fill="#06050F" fill-opacity="0.54" stroke="#C4B5FD" stroke-opacity="0.26" stroke-width="1"/>
+    <g clip-path="url(#loc_pane_clip)">
+      <g transform="skewX(-22)"><rect x="-180" y="60" width="170" height="380" fill="url(#loc_sheen)" opacity="0.24"><animate attributeName="x" values="-180;1380;1380" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="9.4s" repeatCount="indefinite"/></rect></g>
+    </g>
     <line x1="42" y1="68.8" x2="540" y2="68.8" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.1"/>
+    <rect x="40" y="68" width="90" height="1.6" rx="0.8" fill="#C6FF34" opacity="0.82"><animate attributeName="x" values="40;1066;40" dur="6.8s" repeatCount="indefinite"/></rect>
+    <circle cx="144" cy="416" r="1.7" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="416;86" dur="7.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="7.6s" repeatCount="indefinite"/></circle>
+    <circle cx="598" cy="418" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="418;84" dur="8.2s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.75;0" dur="8.2s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1018" cy="414" r="1.7" fill="#34D399" opacity="0"><animate attributeName="cy" values="414;88" dur="7.2s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.76;0" dur="7.2s" begin="1.1s" repeatCount="indefinite"/></circle>
 
     <text x="56" y="100" class="folio" font-size="14.5" fill="#C6FF34">Verified source lines (no blank lines or comments)</text>
     <text x="1144" y="100" text-anchor="end" class="folio" font-size="14.5" fill="#EAD292">Live verified codebase</text>
-    <text x="56" y="148" class="cinzel" font-size="42" font-weight="800" fill="#F4F2EA">134.185 <tspan class="folio" font-size="21" fill="#EAD292">baris kode</tspan></text>
+    <text x="56" y="148" class="cinzel" font-size="42" font-weight="800" fill="#F4F2EA">135.154 <tspan class="folio" font-size="21" fill="#EAD292">baris kode</tspan></text>
     <text x="1144" y="144" text-anchor="end" class="cinzel" font-size="22" fill="#EAD292">9 <tspan class="folio" font-size="16" fill="#D5CFE6">active repos, </tspan>14 <tspan class="folio" font-size="16" fill="#D5CFE6">languages</tspan></text>
-    <text x="56" y="172" class="folio" font-size="15.5" fill="#D5CFE6">657 file  ·  9 repo  ·  14 bahasa</text>
+    <text x="56" y="172" class="folio" font-size="15.5" fill="#D5CFE6">660 file  ·  9 repo  ·  14 bahasa</text>
     <text x="1144" y="172" text-anchor="end" class="folio" font-size="14" fill="#C6FF34">Auto-synced on every commit &amp; 15-min CI</text>
 
     <g clip-path="url(#loc_bar_clip)">
-      <rect x="56.00" y="186" width="542.42" height="16" fill="#7DA8E6"/>
-      <rect x="597.82" y="186" width="223.64" height="16" fill="#9CC084"/>
-      <rect x="820.86" y="186" width="111.58" height="16" fill="#8E96C8"/>
-      <rect x="931.84" y="186" width="57.18" height="16" fill="#E5C068"/>
-      <rect x="988.42" y="186" width="50.65" height="16" fill="#B399EE"/>
-      <rect x="1038.46" y="186" width="40.86" height="16" fill="#6EA8A6"/>
-      <rect x="1078.72" y="186" width="38.68" height="16" fill="#6BB5C9"/>
-      <rect x="1116.80" y="186" width="10.39" height="16" fill="#C98D6B"/>
-      <rect x="1126.59" y="186" width="6.04" height="16" fill="#7EA876"/>
-      <rect x="1132.03" y="186" width="4.95" height="16" fill="#C96D68"/>
-      <rect x="1136.38" y="186" width="8.22" height="16" fill="#6B7280"/>
+      <rect x="56.00" y="186" width="545.69" height="16" fill="#9D6BFF"/>
+      <rect x="601.09" y="186" width="222.55" height="16" fill="#C6FF34"/>
+      <rect x="823.04" y="186" width="110.49" height="16" fill="#8E96C8"/>
+      <rect x="932.93" y="186" width="56.09" height="16" fill="#EAD292"/>
+      <rect x="988.42" y="186" width="49.56" height="16" fill="#9D6BFF"/>
+      <rect x="1037.38" y="186" width="40.86" height="16" fill="#6EA8A6"/>
+      <rect x="1077.63" y="186" width="38.68" height="16" fill="#6BB5C9"/>
+      <rect x="1115.71" y="186" width="10.39" height="16" fill="#C98D6B"/>
+      <rect x="1125.50" y="186" width="6.04" height="16" fill="#7EA876"/>
+      <rect x="1130.94" y="186" width="4.95" height="16" fill="#C96D68"/>
+      <rect x="1135.30" y="186" width="9.30" height="16" fill="#6B7280"/>
       <rect x="-220" y="186" width="220" height="16" fill="url(#loc_sheen)">
-        <animate attributeName="x" values="-220;1320" dur="6.5s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="-220;1320" dur="4.2s" repeatCount="indefinite"/>
       </rect>
     </g>
 
     <line x1="598" y1="224" x2="598" y2="392" stroke="#7F3AED" stroke-opacity="0.22" stroke-width="1"/>
     
-      <circle cx="64" cy="237" r="6" fill="#7DA8E6"/>
-      <text x="84" y="242" class="sans-bold" font-size="16" fill="#F4EFE6">TypeScript</text>
-      <text x="562" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">66.862 baris  ·  <tspan fill="#7DA8E6" font-weight="600">49.8%</tspan></text>
+      <circle cx="64" cy="237" r="6" fill="#9D6BFF"/>
+      <text x="84" y="242" class="sans-bold" font-size="16" fill="#F4F2EA">TypeScript</text>
+      <text x="562" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">67.772 baris  ·  <tspan fill="#9D6BFF" font-weight="600">50.1%</tspan></text>
 
-      <circle cx="638" cy="237" r="6" fill="#9CC084"/>
-      <text x="658" y="242" class="sans-bold" font-size="16" fill="#F4EFE6">JSX</text>
-      <text x="1144" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">27.535 baris  ·  <tspan fill="#9CC084" font-weight="600">20.5%</tspan></text>
+      <circle cx="638" cy="237" r="6" fill="#C6FF34"/>
+      <text x="658" y="242" class="sans-bold" font-size="16" fill="#F4F2EA">JSX</text>
+      <text x="1144" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">27.535 baris  ·  <tspan fill="#C6FF34" font-weight="600">20.4%</tspan></text>
 
       <circle cx="64" cy="273" r="6" fill="#8E96C8"/>
-      <text x="84" y="278" class="sans-bold" font-size="16" fill="#F4EFE6">PHP</text>
-      <text x="562" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">13.628 baris  ·  <tspan fill="#8E96C8" font-weight="600">10.2%</tspan></text>
+      <text x="84" y="278" class="sans-bold" font-size="16" fill="#F4F2EA">PHP</text>
+      <text x="562" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">13.628 baris  ·  <tspan fill="#8E96C8" font-weight="600">10.1%</tspan></text>
 
-      <circle cx="638" cy="273" r="6" fill="#E5C068"/>
-      <text x="658" y="278" class="sans-bold" font-size="16" fill="#F4EFE6">JavaScript</text>
-      <text x="1144" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">6.915 baris  ·  <tspan fill="#E5C068" font-weight="600">5.2%</tspan></text>
+      <circle cx="638" cy="273" r="6" fill="#EAD292"/>
+      <text x="658" y="278" class="sans-bold" font-size="16" fill="#F4F2EA">JavaScript</text>
+      <text x="1144" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">6.915 baris  ·  <tspan fill="#EAD292" font-weight="600">5.1%</tspan></text>
 
-      <circle cx="64" cy="309" r="6" fill="#B399EE"/>
-      <text x="84" y="314" class="sans-bold" font-size="16" fill="#F4EFE6">CSS</text>
-      <text x="562" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">6.106 baris  ·  <tspan fill="#B399EE" font-weight="600">4.6%</tspan></text>
+      <circle cx="64" cy="309" r="6" fill="#9D6BFF"/>
+      <text x="84" y="314" class="sans-bold" font-size="16" fill="#F4F2EA">CSS</text>
+      <text x="562" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">6.113 baris  ·  <tspan fill="#9D6BFF" font-weight="600">4.5%</tspan></text>
 
       <circle cx="638" cy="309" r="6" fill="#6EA8A6"/>
-      <text x="658" y="314" class="sans-bold" font-size="16" fill="#F4EFE6">Python</text>
-      <text x="1144" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">4.952 baris  ·  <tspan fill="#6EA8A6" font-weight="600">3.7%</tspan></text>
+      <text x="658" y="314" class="sans-bold" font-size="16" fill="#F4F2EA">Python</text>
+      <text x="1144" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">4.973 baris  ·  <tspan fill="#6EA8A6" font-weight="600">3.7%</tspan></text>
 
       <circle cx="64" cy="345" r="6" fill="#6BB5C9"/>
-      <text x="84" y="350" class="sans-bold" font-size="16" fill="#F4EFE6">Go</text>
-      <text x="562" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">4.664 baris  ·  <tspan fill="#6BB5C9" font-weight="600">3.5%</tspan></text>
+      <text x="84" y="350" class="sans-bold" font-size="16" fill="#F4F2EA">Go</text>
+      <text x="562" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">4.680 baris  ·  <tspan fill="#6BB5C9" font-weight="600">3.5%</tspan></text>
 
       <circle cx="638" cy="345" r="6" fill="#C98D6B"/>
-      <text x="658" y="350" class="sans-bold" font-size="16" fill="#F4EFE6">Rust</text>
-      <text x="1144" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">1.165 baris  ·  <tspan fill="#C98D6B" font-weight="600">0.9%</tspan></text>
+      <text x="658" y="350" class="sans-bold" font-size="16" fill="#F4F2EA">Rust</text>
+      <text x="1144" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">1.180 baris  ·  <tspan fill="#C98D6B" font-weight="600">0.9%</tspan></text>
 
       <circle cx="64" cy="381" r="6" fill="#7EA876"/>
-      <text x="84" y="386" class="sans-bold" font-size="16" fill="#F4EFE6">Bourne Shell</text>
-      <text x="562" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">675 baris  ·  <tspan fill="#7EA876" font-weight="600">0.5%</tspan></text>
+      <text x="84" y="386" class="sans-bold" font-size="16" fill="#F4F2EA">Bourne Shell</text>
+      <text x="562" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">675 baris  ·  <tspan fill="#7EA876" font-weight="600">0.5%</tspan></text>
 
       <circle cx="638" cy="381" r="6" fill="#C96D68"/>
-      <text x="658" y="386" class="sans-bold" font-size="16" fill="#F4EFE6">Blade</text>
-      <text x="1144" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">523 baris  ·  <tspan fill="#C96D68" font-weight="600">0.4%</tspan></text>
+      <text x="658" y="386" class="sans-bold" font-size="16" fill="#F4F2EA">Blade</text>
+      <text x="1144" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">523 baris  ·  <tspan fill="#C96D68" font-weight="600">0.4%</tspan></text>
 
     <text x="56" y="414" class="folio" font-size="13.5" fill="#9E97B5">Dihitung dari repo milik sendiri &amp; kontribusi GitHub (termasuk private, tanpa fork), kode aktual tanpa baris kosong &amp; komentar.</text>
     <text x="1144" y="414" text-anchor="end" class="folio" font-size="13.5" fill="#EAD292">Diperbarui 07-12-2026</text>

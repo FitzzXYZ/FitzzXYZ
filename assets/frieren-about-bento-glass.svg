@@ -43,7 +43,7 @@
       <!-- Top-Right Live KPI Frosted Chips -->
       <rect x="362" y="30" width="114" height="24" rx="12" fill="#0A1D1F" fill-opacity="0.72" stroke="#C6FF34" stroke-opacity="0.34" stroke-width="0.9"/>
       <circle cx="376" cy="42" r="3.2" fill="#C6FF34"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/></circle>
-      <text x="386" y="46" class="ab-m" font-size="10.2" fill="#F4F2EA">134.2K LOC</text>
+      <text x="386" y="46" class="ab-m" font-size="10.2" fill="#F4F2EA">135.2K LOC</text>
 
       <rect x="486" y="30" width="112" height="24" rx="12" fill="#0D1824" fill-opacity="0.72" stroke="#C4B5FD" stroke-opacity="0.34" stroke-width="0.9"/>
       <circle cx="500" cy="42" r="3.2" fill="#C4B5FD"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.0s" begin="0.8s" repeatCount="indefinite"/></circle>

@@ -35,7 +35,7 @@
   }
   .pulse { animation: pulseGlow 2.8s ease-in-out infinite; }
 </style>
-  </defs>
+  <linearGradient id="fx_card_shn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C4B5FD" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/></linearGradient><clipPath id="fx_card_clip"><rect x="0" y="0" width="1200" height="430" rx="14"/></clipPath></defs>
 
   <g clip-path="url(#galOuter)">
     <rect x="0" y="0" width="1200" height="430" rx="20" fill="#0B0E11"/>
@@ -87,4 +87,5 @@
 
     <rect x="0.5" y="0.5" width="1199" height="429" rx="19.5" fill="none" stroke="#262F3A" stroke-width="1"/>
   </g>
+<!-- MOTION_FX_V4 --><g clip-path="url(#fx_card_clip)" pointer-events="none"><circle cx="168.0" cy="387.0" r="1.5" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="387.0;51.6" dur="6.2s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="456.0" cy="395.6" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="395.6;60.2" dur="7.0s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="7.0s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="768.0" cy="387.0" r="1.5" fill="#34D399" opacity="0"><animate attributeName="cy" values="387.0;43.0" dur="6.6s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.6s" begin="2.5s" repeatCount="indefinite"/></circle><circle cx="1032.0" cy="378.4" r="1.6" fill="#EAD292" opacity="0"><animate attributeName="cy" values="378.4;68.8" dur="7.2s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="7.2s" begin="0.9s" repeatCount="indefinite"/></circle><g transform="skewX(-22)"><rect x="-328" y="-10" width="288" height="450" fill="url(#fx_card_shn)"><animate attributeName="x" values="-328;1290;1290" keyTimes="0;0.42;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="8.6s" repeatCount="indefinite"/></rect></g><rect x="30.0" y="1.2" width="96.0" height="1.6" rx="0.8" fill="#C6FF34" opacity="0.82"><animate attributeName="x" values="30.0;1074.0;30.0" dur="6.2s" begin="0.4s" repeatCount="indefinite"/></rect></g>
 </svg>

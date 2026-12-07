@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ====================================================================== -->
-<!-- ACT I · HYPRLAND WAYBAR, OBSIDIAN HERO STAGE & LIVE ÜBEL HOROLOGIUM    -->
+<!-- HERO STAGE · HYPRLAND WAYBAR, DUAL PORTRAIT GLASS & LIVE HOROLOGIUM    -->
 <!-- ====================================================================== -->
 
 <p>
@@ -19,25 +19,21 @@
 
 <p>
   <a href="https://github.com/FitzzXYZ">
-    <img src="https://fitzzxyz.vercel.app/api/clock?tz=Asia/Jakarta&amp;v=ubel-glass3" alt="Übel Horologium — Live Real-Time WIB Crystal Glass Astrolabe Clock &amp; 29 Years Post-Himmel" width="100%" />
+    <img src="https://fitzzxyz.vercel.app/api/clock?tz=Asia/Jakarta&amp;v=ubel-motion4" alt="Übel Horologium — Live Real-Time WIB Crystal Glass Astrolabe Clock &amp; 29 Years Post-Himmel" width="100%" />
   </a>
 </p>
 
-<p>
-  <img src="./assets/frieren-desktop-banner-glass.svg" alt="FitzzXYZ Aureole Twilight Glass Desktop — Live System Identity &amp; Acoustic Resonance" width="100%" />
-</p>
-
 <!-- ====================================================================== -->
-<!-- ACT II · ARCANIST IDENTITY, UNIFIED STACK & FOUR LAWS CODEX            -->
+<!-- 01 · IDENTITY, ARCHITECTURE, FOUR LAWS & DELIVERY WORKFLOW             -->
 <!-- ====================================================================== -->
 
 <p>
-  <img src="./assets/sec-01-craft.svg" alt="01 — Arcanist Identity, Unified Stack &amp; Codex" width="100%" />
+  <img src="./assets/sec-01-craft.svg" alt="01 — Identity, Stack &amp; Delivery Workflow" width="100%" />
 </p>
 
 <p>
   <a href="https://github.com/FitzzXYZ">
-    <img src="./assets/frieren-about-bento-glass.svg" alt="FitzzXYZ Identity Bento — Full-Stack Builder, UI/UX Craft, Enterprise APIs &amp; Plate I Übel Forest Gaze" width="100%" />
+    <img src="./assets/frieren-about-bento-glass.svg" alt="FitzzXYZ Identity Bento — Full-Stack Builder, UI/UX Craft &amp; Plate I Übel Forest Gaze" width="100%" />
   </a>
 </p>
 
@@ -54,28 +50,34 @@
 </p>
 
 <p>
-  <a href="https://github.com/FitzzXYZ?tab=repositories">
-    <img src="./assets/frieren-project-dossier.svg" alt="Verified Polyglot Repository Dossier — Actual Codebase Scale across FitzzXYZ Repositories" width="100%" />
-  </a>
-</p>
-
-<p>
   <a href="https://github.com/FitzzXYZ/FitzzXYZ/actions">
     <img src="./assets/ubel-codex-bento-glass.svg" alt="Übel First-Class Arcanist Codex with Full-Frame Plates VIII Editorial Poster &amp; IX Crimson Stare" width="100%" />
   </a>
 </p>
 
+<p>
+  <a href="https://github.com/FitzzXYZ/FitzzXYZ/actions">
+    <img src="./assets/ubel-workbench-pipeline-v2.svg" alt="First-Class Arcanist Workbench &amp; Deterministic CI Pipeline with Plate X Golden Halberd Übel" width="100%" />
+  </a>
+</p>
+
 <!-- ====================================================================== -->
-<!-- ACT III · FULL-STACK WEB, UI/UX & ENTERPRISE SYSTEMS PORTFOLIO         -->
+<!-- 02 · FULL-STACK WEB, UI/UX & ENTERPRISE SYSTEMS PORTFOLIO              -->
 <!-- ====================================================================== -->
 
 <p>
-  <img src="./assets/sec-act3-portfolio.svg" alt="02 — Full-Stack Web, UI/UX &amp; Enterprise Systems Portfolio" width="100%" />
+  <img src="./assets/sec-act3-portfolio.svg" alt="02 — Full-Stack Web, UI/UX &amp; Enterprise Portfolio" width="100%" />
 </p>
 
 <p>
   <a href="https://github.com/FitzzXYZ?tab=repositories">
     <img src="./assets/ubel-portfolio-fullstack-glass.svg" alt="Portfolio Chapter I — RS UNIMUS Healthcare UI/UX, Hafiz Editorial Folio &amp; FitzzXYZ Edge with Plate XIV Übel Studio" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/FitzzXYZ?tab=repositories">
+    <img src="./assets/ubel-portfolio-commerce-glass.svg" alt="Portfolio Chapter II — Pasar Lokal Pintar, Arunika POS, RPL-Web &amp; SPK with Plates XV &amp; XVI Übel" width="100%" />
   </a>
 </p>
 
@@ -93,7 +95,7 @@
 
 <p>
   <a href="https://github.com/FitzzXYZ?tab=repositories">
-    <img src="./assets/ubel-portfolio-commerce-glass.svg" alt="Portfolio Chapter II — Pasar Lokal Pintar, Arunika POS, RPL-Web &amp; SPK with Plates XV &amp; XVI Übel" width="100%" />
+    <img src="./assets/frieren-project-dossier.svg" alt="Verified Polyglot Repository Dossier — Actual Codebase Scale across FitzzXYZ Repositories" width="100%" />
   </a>
 </p>
 
@@ -118,16 +120,16 @@
 </p>
 
 <!-- ====================================================================== -->
-<!-- ACT IV · INTERACTIVE DUNGEON TRIAL & POLYGLOT LIVE TELEMETRY           -->
+<!-- 03 · LIVE SERVERLESS RUNTIMES & VERIFIED CODEBASE TELEMETRY            -->
 <!-- ====================================================================== -->
 
 <p>
-  <img src="./assets/sec-02-arena.svg" alt="03 — Interactive Dungeon Trial &amp; Polyglot Telemetry" width="100%" />
+  <img src="./assets/sec-02-arena.svg" alt="03 — Live Serverless Runtimes &amp; Codebase Telemetry" width="100%" />
 </p>
 
 <p>
   <a href="https://fitzzxyz.vercel.app/api/game?act=reelseiden">
-    <img src="https://fitzzxyz.vercel.app/api/game?v=ubel-glass3" alt="Arcane Trial Arena — Interactive Übel vs. Clone Duel &amp; Frieren Mimic Chest Roulette" width="100%" />
+    <img src="https://fitzzxyz.vercel.app/api/game?v=ubel-motion4" alt="Arcane Trial Arena — Interactive Übel vs. Clone Duel &amp; Frieren Mimic Chest Roulette" width="100%" />
   </a>
 </p>
 
@@ -146,25 +148,25 @@
 
 <p>
   <a href="https://fitzzxyz.vercel.app/api/telemetry?format=json">
-    <img src="https://fitzzxyz.vercel.app/api/telemetry?v=ubel-glass3" alt="Global Dungeon Ledger — Live Go Serverless &amp; Upstash Redis Telemetry" width="100%" />
+    <img src="https://fitzzxyz.vercel.app/api/telemetry?v=ubel-motion4" alt="Global Dungeon Ledger — Live Go Serverless &amp; Upstash Redis Telemetry" width="100%" />
   </a>
 </p>
 
 <p>
   <a href="https://fitzzxyz.vercel.app/api/oracle?format=json">
-    <img src="https://fitzzxyz.vercel.app/api/oracle?v=ubel-glass3" alt="First-Class Combat Oracle — Live Rust Fluid Runtime Probability Engine" width="100%" />
+    <img src="https://fitzzxyz.vercel.app/api/oracle?v=ubel-motion4" alt="First-Class Combat Oracle — Live Rust Fluid Runtime Probability Engine" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/FitzzXYZ?tab=repositories">
+    <img src="./assets/frieren-total-loc.svg" alt="Total Kode yang Sudah Saya Tulis — 135.154 baris kode (660 file · 9 repo · 14 bahasa)" width="100%" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/FitzzXYZ">
     <img src="./assets/frieren-telemetry-ledger.svg" alt="FitzzXYZ GitHub Telemetry Ledger — Verified Contributions, Commits &amp; Repositories" width="100%" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/FitzzXYZ?tab=repositories">
-    <img src="./assets/frieren-total-loc.svg" alt="Total Kode yang Sudah Saya Tulis — 134.185 baris kode (657 file · 9 repo · 14 bahasa)" width="100%" />
   </a>
 </p>
 
@@ -187,17 +189,15 @@
 </p>
 
 <!-- ====================================================================== -->
-<!-- ACT V · WORKBENCH, MONOGRAPH, VIOLET ANTHOLOGY, 8 REELS & AUREOLE      -->
+<!-- 04 · DESKTOP CRAFT, VISUAL MONOGRAPH, 8 LIVE REELS & AUREOLE EPILOGUE  -->
 <!-- ====================================================================== -->
 
 <p>
-  <img src="./assets/sec-05-cinema.svg" alt="04 — Grimoire Cinema, Monograph Plates &amp; Violet Glass Anthology" width="100%" />
+  <img src="./assets/sec-05-cinema.svg" alt="04 — Desktop Craft, Visual Monograph &amp; Motion Cinema" width="100%" />
 </p>
 
 <p>
-  <a href="https://github.com/FitzzXYZ">
-    <img src="./assets/ubel-workbench-pipeline-v2.svg" alt="First-Class Arcanist Workbench &amp; Delivery Pipeline with Plate X Golden Halberd Übel" width="100%" />
-  </a>
+  <img src="./assets/frieren-desktop-banner-glass.svg" alt="FitzzXYZ Aureole Twilight Glass Desktop — Live System Identity &amp; Acoustic Resonance" width="100%" />
 </p>
 
 <p>
@@ -213,26 +213,10 @@
 </p>
 
 <p>
-  <a href="https://github.com/FitzzXYZ">
-    <img src="./assets/ubel-violet-resonance-glass.svg" alt="Dark Violet Resonance Anthology — Plates XVIII to XXI Uncropped Übel Frosted Glass" width="100%" />
-  </a>
-</p>
-
-<p>
   <img src="./assets/frieren-ost-player.svg" alt="Evan Call OST Grimoire Player — Zoltraak, Frieren the Slayer &amp; Time Flows Ever Onward" width="100%" />
 </p>
 
 <table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/lore-panel-6.svg" alt="REEL VI · UBEL CALM SIDE GAZE" width="100%" />
-      <img src="./assets/ubel-calm-gaze.gif" alt="Übel — Calm Side Gaze &amp; Whispered Resolve" width="100%" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="./assets/lore-panel-7.svg" alt="REEL VII · UBEL TRANQUIL HALO" width="100%" />
-      <img src="./assets/ubel-calm-halo.gif" alt="Übel — Tranquil Mana Halo &amp; Poise" width="100%" />
-    </td>
-  </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/lore-panel-1.svg" alt="REEL I · REELSEIDEN VERDANT FOREST" width="100%" />
@@ -257,6 +241,16 @@
     <td width="50%" align="center" valign="top">
       <img src="./assets/lore-panel-5.svg" alt="REEL V · UBEL POISED SALUTE" width="100%" />
       <img src="./assets/ubel-calm-salute.gif" alt="Übel — Calm Poised Gesture" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/lore-panel-6.svg" alt="REEL VI · UBEL CALM SIDE GAZE" width="100%" />
+      <img src="./assets/ubel-calm-gaze.gif" alt="Übel — Calm Side Gaze &amp; Whispered Resolve" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./assets/lore-panel-7.svg" alt="REEL VII · UBEL TRANQUIL HALO" width="100%" />
+      <img src="./assets/ubel-calm-halo.gif" alt="Übel — Tranquil Mana Halo &amp; Poise" width="100%" />
     </td>
     <td width="50%" align="center" valign="top">
       <img src="./assets/lore-panel-8.svg" alt="REEL VIII · UBEL QUIET REPOSE" width="100%" />
@@ -300,7 +294,7 @@
 </details>
 
 <!-- ====================================================================== -->
-<!-- ACT V FINALE · ROAD TO AUREOLE EPILOGUE & CONTINENTAL COLOPHON         -->
+<!-- FINALE · ROAD TO AUREOLE EPILOGUE & CONTINENTAL COLOPHON               -->
 <!-- ====================================================================== -->
 
 <p>

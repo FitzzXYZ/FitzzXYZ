@@ -537,24 +537,35 @@ function renderSegmentedBar(
     const tx = (x + (w / segments) * i).toFixed(1);
     ticks += `<line x1="${tx}" y1="${y}" x2="${tx}" y2="${y + h}" stroke="#090C0A" stroke-opacity="0.65" stroke-width="1"/>`;
   }
+  const barClipId = `${fillGrad}_bc_${Math.round(x)}_${Math.round(y)}`;
   return `
+    <clipPath id="${barClipId}"><rect x="${x}" y="${y}" width="${fillW}" height="${h}" rx="3"/></clipPath>
     <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${bgCol}"/>
     <rect x="${x}" y="${y}" width="${fillW}" height="${h}" rx="3" fill="url(#${fillGrad})">
-      <animate attributeName="fill-opacity" values="0.82;1;0.82" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.84;1;0.84" dur="2.0s" repeatCount="indefinite"/>
     </rect>
+    <g clip-path="url(#${barClipId})">
+      <rect x="${x - 80}" y="${y}" width="80" height="${h}" fill="url(#gm_bar_glint)">
+        <animate attributeName="x" values="${x - 80};${x + w + 40};${x + w + 40}" keyTimes="0;0.55;1" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
     ${ticks}`;
 }
 
 function renderAmbientParticles(): string {
   const motes = [
-    { cx: 92, cy: 174, r: 1.8, col: "#9CC084", dur: "3.4s", dy: -18 },
-    { cx: 224, cy: 152, r: 1.5, col: "#E5C068", dur: "4.1s", dy: -22 },
-    { cx: 304, cy: 204, r: 2.0, col: "#9CC084", dur: "2.9s", dy: -16 },
-    { cx: 368, cy: 138, r: 1.6, col: "#B399EE", dur: "3.7s", dy: -20 },
-    { cx: 472, cy: 168, r: 1.8, col: "#E5C068", dur: "3.2s", dy: -19 },
-    { cx: 586, cy: 180, r: 1.7, col: "#D4886A", dur: "2.7s", dy: -15 },
-    { cx: 786, cy: 196, r: 1.6, col: "#E5C068", dur: "3.8s", dy: -18 },
-    { cx: 1044, cy: 192, r: 1.8, col: "#9CC084", dur: "3.5s", dy: -20 },
+    { cx: 74, cy: 190, r: 1.7, col: "#C6FF34", dur: "4.6s", dy: -28 },
+    { cx: 146, cy: 162, r: 1.9, col: "#34D399", dur: "3.8s", dy: -24 },
+    { cx: 224, cy: 152, r: 1.5, col: "#EAD292", dur: "4.2s", dy: -26 },
+    { cx: 304, cy: 204, r: 2.0, col: "#C6FF34", dur: "3.1s", dy: -22 },
+    { cx: 368, cy: 138, r: 1.6, col: "#C4B5FD", dur: "3.7s", dy: -24 },
+    { cx: 472, cy: 168, r: 1.8, col: "#EAD292", dur: "3.4s", dy: -22 },
+    { cx: 586, cy: 180, r: 1.7, col: "#A855F7", dur: "2.9s", dy: -19 },
+    { cx: 716, cy: 206, r: 1.6, col: "#34D399", dur: "4.0s", dy: -24 },
+    { cx: 786, cy: 196, r: 1.6, col: "#C6FF34", dur: "3.8s", dy: -22 },
+    { cx: 940, cy: 176, r: 1.7, col: "#C4B5FD", dur: "4.3s", dy: -25 },
+    { cx: 1044, cy: 192, r: 1.8, col: "#C6FF34", dur: "3.5s", dy: -22 },
+    { cx: 1138, cy: 166, r: 1.5, col: "#EAD292", dur: "4.1s", dy: -20 },
   ];
   return motes
     .map(
@@ -866,7 +877,20 @@ export function buildGameSvg(st: ArenaState): string {
       <stop offset="0%" stop-color="#B8568C"/>
       <stop offset="100%" stop-color="#EAD292"/>
     </linearGradient>
+    <linearGradient id="gm_bar_glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gm_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="gm_clip"><rect x="0" y="0" width="1200" height="456" rx="14"/></clipPath>
+    <clipPath id="gm_stage_clip"><rect x="40" y="92" width="584" height="162" rx="11"/></clipPath>
+    <clipPath id="gm_chr1_clip"><rect x="40" y="292" width="584" height="140" rx="11"/></clipPath>
+    <clipPath id="gm_chr2_clip"><rect x="672" y="292" width="492" height="140" rx="11"/></clipPath>
     <clipPath id="ubel_av"><rect x="52" y="104" width="64" height="64" rx="8"/></clipPath>
     <clipPath id="spiegel_av"><rect x="548" y="104" width="64" height="64" rx="8"/></clipPath>
     <clipPath id="duel_well_clip"><rect x="44" y="294" width="572" height="136" rx="6"/></clipPath>
@@ -910,8 +934,13 @@ export function buildGameSvg(st: ArenaState): string {
     <text x="624" y="80" text-anchor="end" class="svg-folio" font-size="14" fill="${st.endingReached ? "#C6FF34" : bossStateCol}">${st.endingReached ? "First-Class Privilege Awarded" : `Next intent: ${xmlEsc(bossIntent)}`}</text>
 
     <!-- Smoked-Crystal Arena Stage -->
-    <rect x="40" y="92" width="584" height="162" rx="11" fill="url(#gm_pane_glass)" stroke="url(#gm_border)" stroke-width="1"/>
+    <g clip-path="url(#gm_stage_clip)">
+      <rect x="40" y="92" width="584" height="162" fill="url(#gm_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="-120" y="88" width="120" height="170" fill="url(#gm_sheen)"><animate attributeName="x" values="-120;760;760" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="8.4s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="40" y="92" width="584" height="162" rx="11" fill="none" stroke="url(#gm_border)" stroke-width="1"/>
     <line x1="56" y1="92.8" x2="420" y2="92.8" stroke="#FFFFFF" stroke-opacity="0.44" stroke-width="1.1"/>
+    <rect x="52" y="92" width="76" height="1.5" rx="0.7" fill="#C6FF34" opacity="0.82"><animate attributeName="x" values="52;536;52" dur="6.2s" repeatCount="indefinite"/></rect>
 
     <!-- Ambient Dungeon Mana Particles -->
     ${renderAmbientParticles()}
@@ -1016,7 +1045,11 @@ export function buildGameSvg(st: ArenaState): string {
     <text x="524" y="276" class="svg-body" font-size="13" fill="#E5C068">${xmlEsc(hist[3] || "")}</text>
 
     <!-- Duel Chronicle Well (Smoked-Crystal Glass Pane, smart auto-fit prevents mid-word clipping) -->
-    <rect x="40" y="292" width="584" height="140" rx="11" fill="url(#gm_pane_glass)" stroke="url(#gm_border)" stroke-width="1"/>
+    <g clip-path="url(#gm_chr1_clip)">
+      <rect x="40" y="292" width="584" height="140" fill="url(#gm_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="-120" y="288" width="120" height="148" fill="url(#gm_sheen)"><animate attributeName="x" values="-120;780;780" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="9.6s" begin="1.4s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="40" y="292" width="584" height="140" rx="11" fill="none" stroke="url(#gm_border)" stroke-width="1"/>
     <line x1="56" y1="292.8" x2="420" y2="292.8" stroke="#FFFFFF" stroke-opacity="0.44" stroke-width="1.1"/>
     <g clip-path="url(#duel_well_clip)">
       <text x="56" y="316" class="svg-body" font-size="14" fill="#EAD292">Combat Chronicle &amp; Tactical Advisor</text>
@@ -1048,7 +1081,11 @@ export function buildGameSvg(st: ArenaState): string {
     <text x="1164" y="276" text-anchor="end" class="svg-folio" font-size="13.5" fill="#C6FF34">${st.relicCount || 3} Folios Collected</text>
 
     <!-- Reliquary Appraisal Well (Smoked-Crystal Glass Pane, smart auto-fit prevents mid-word clipping) -->
-    <rect x="672" y="292" width="492" height="140" rx="11" fill="url(#gm_pane_glass)" stroke="url(#gm_border)" stroke-width="1"/>
+    <g clip-path="url(#gm_chr2_clip)">
+      <rect x="672" y="292" width="492" height="140" fill="url(#gm_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="520" y="288" width="110" height="148" fill="url(#gm_sheen)"><animate attributeName="x" values="520;1290;1290" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="10.2s" begin="2.8s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="672" y="292" width="492" height="140" rx="11" fill="none" stroke="url(#gm_border)" stroke-width="1"/>
     <line x1="688" y1="292.8" x2="1010" y2="292.8" stroke="#FFFFFF" stroke-opacity="0.44" stroke-width="1.1"/>
     <g clip-path="url(#chest_well_clip)">
       <text x="688" y="316" class="svg-body" font-size="14" fill="#C4B5FD">Reliquary Appraisal Ledger</text>

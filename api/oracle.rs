@@ -363,6 +363,8 @@ fn render_svg(rep: &OracleReport) -> String {
       <stop offset="100%" stop-color="#F4F2EA" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="rs_clip"><rect x="0" y="0" width="1200" height="192" rx="14"/></clipPath>
+    <clipPath id="rs_p1"><rect x="20" y="46" width="664" height="132" rx="12"/></clipPath>
+    <clipPath id="rs_p2"><rect x="698" y="46" width="482" height="132" rx="12"/></clipPath>
     <clipPath id="rs_b1"><rect x="38" y="103" width="{std_w}" height="6" rx="3"/></clipPath>
     <clipPath id="rs_b2"><rect x="38" y="135" width="{bound_w}" height="6" rx="3"/></clipPath>
     <clipPath id="rs_b3"><rect x="38" y="167" width="{emp_w}" height="6" rx="3"/></clipPath>
@@ -386,10 +388,12 @@ fn render_svg(rep: &OracleReport) -> String {
     <rect x="0" y="0" width="1200" height="192" fill="url(#rs_orb1)"/>
     <rect x="0" y="0" width="1200" height="192" fill="url(#rs_orb2)"/>
     <!-- Subtle Atmospheric Twilight Mountain Horizon Behind Frosted Panes -->
-    <path d="M 0 192 L 0 124 Q 200 92 410 130 T 820 108 T 1200 132 L 1200 192 Z" fill="#1F123A" fill-opacity="0.46"/>
+    <path d="M 0 192 L 0 124 Q 200 92 410 130 T 820 108 T 1200 132 L 1200 192 Z" fill="#1F123A" fill-opacity="0.46"><animate attributeName="fill-opacity" values="0.34;0.58;0.34" dur="7.8s" repeatCount="indefinite"/></path>
     <path d="M 0 192 L 0 156 Q 280 124 560 150 T 1010 132 L 1200 148 L 1200 192 Z" fill="#0B091A" fill-opacity="0.62"/>
-    <circle cx="691" cy="180" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="180;24" dur="8.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.76;0" dur="8.6s" repeatCount="indefinite"/></circle>
-    <circle cx="964" cy="182" r="1.5" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="182;26" dur="9.2s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.74;0" dur="9.2s" begin="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="144" cy="180" r="1.6" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="180;22" dur="6.8s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.82;0" dur="6.8s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="430" cy="182" r="1.5" fill="#34D399" opacity="0"><animate attributeName="cy" values="182;24" dur="7.4s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="7.4s" begin="2.0s" repeatCount="indefinite"/></circle>
+    <circle cx="691" cy="180" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="180;24" dur="6.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.86;0" dur="6.6s" repeatCount="indefinite"/></circle>
+    <circle cx="964" cy="182" r="1.5" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="182;26" dur="7.0s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.84;0" dur="7.0s" begin="2.8s" repeatCount="indefinite"/></circle>
     <polygon points="888,0 1200,0 1200,192 1004,192" fill="#7F3AED" fill-opacity="0.09"/>
     <polygon points="0,52 164,0 248,192 0,192" fill="#34D399" fill-opacity="0.055"/>
     <rect x="0" y="0" width="1200" height="192" fill="url(#rs_frost)"/>
@@ -403,8 +407,13 @@ fn render_svg(rep: &OracleReport) -> String {
 
     <!-- Floating Frosted Glass Pane I (Left 56% Reelseiden Damage Spectrum) -->
     <rect x="20" y="48" width="664" height="132" rx="12" fill="#020108" fill-opacity="0.46"/>
-    <rect x="20" y="46" width="664" height="132" rx="12" fill="url(#rs_pane_glass)" stroke="url(#rs_rim)" stroke-width="1.05"/>
+    <g clip-path="url(#rs_p1)">
+      <rect x="20" y="46" width="664" height="132" fill="url(#rs_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="-140" y="40" width="130" height="145" fill="url(#rs_shimmer)" opacity="0.24"><animate attributeName="x" values="-140;790;790" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="8.0s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="20" y="46" width="664" height="132" rx="12" fill="none" stroke="url(#rs_rim)" stroke-width="1.05"/>
     <line x1="36" y1="46.8" x2="510" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="34" y="46" width="76" height="1.5" rx="0.7" fill="#C6FF34" opacity="0.82"><animate attributeName="x" values="34;588;34" dur="6.4s" repeatCount="indefinite"/></rect>
     <text x="38" y="70" class="r-body" font-size="15.5" fill="#F4F2EA">{boss_label}</text>
     <text x="664" y="70" text-anchor="end" class="r-mono" font-size="11.2" fill="#D5CFE6">HP {boss_hp}/{boss_max_hp} | Ward {armor}% | Empathy {empathy}/3</text>
 
@@ -412,25 +421,31 @@ fn render_svg(rep: &OracleReport) -> String {
     <text x="664" y="96" text-anchor="end" class="r-mono" font-size="11.2" fill="#C6FF34">{std_min}–{std_max} dmg (avg {std_avg})</text>
     <rect x="38" y="103" width="620" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
     <rect x="38" y="103" width="{std_w}" height="6" rx="3" fill="#C6FF34"/>
-    <g clip-path="url(#rs_b1)"><rect x="-40" y="102" width="90" height="8" fill="url(#rs_shimmer)"><animate attributeName="x" values="-40;680;680" keyTimes="0;0.45;1" dur="6.6s" repeatCount="indefinite"/></rect></g>
+    <g clip-path="url(#rs_b1)"><rect x="-40" y="102" width="90" height="8" fill="url(#rs_shimmer)"><animate attributeName="x" values="-40;680;680" keyTimes="0;0.55;1" dur="4.0s" repeatCount="indefinite"/></rect></g>
 
     <text x="38" y="128" class="r-body" font-size="13.5" fill="#D5CFE6">Sorganeil 2.2x sight-lock + Perfect Sever</text>
     <text x="664" y="128" text-anchor="end" class="r-mono" font-size="11.2" fill="#C4B5FD">{bnd_min}–{bnd_max} dmg</text>
     <rect x="38" y="135" width="620" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
     <rect x="38" y="135" width="{bound_w}" height="6" rx="3" fill="#7F3AED"/>
-    <g clip-path="url(#rs_b2)"><rect x="-40" y="134" width="90" height="8" fill="url(#rs_shimmer)"><animate attributeName="x" values="-40;680;680" keyTimes="0;0.45;1" dur="7.2s" begin="1.5s" repeatCount="indefinite"/></rect></g>
+    <g clip-path="url(#rs_b2)"><rect x="-40" y="134" width="90" height="8" fill="url(#rs_shimmer)"><animate attributeName="x" values="-40;680;680" keyTimes="0;0.55;1" dur="4.4s" begin="1.1s" repeatCount="indefinite"/></rect></g>
 
     <text x="38" y="160" class="r-body" font-size="13.5" fill="#34D399">Empathy 3/3 true cleave (ignores armor ward)</text>
     <text x="664" y="160" text-anchor="end" class="r-mono" font-size="11.2" fill="#34D399">{emp_min}–{emp_max} dmg</text>
     <rect x="38" y="167" width="620" height="6" rx="3" fill="#120E24" fill-opacity="0.85"/>
     <rect x="38" y="167" width="{emp_w}" height="6" rx="3" fill="#34D399"/>
-    <g clip-path="url(#rs_b3)"><rect x="-40" y="166" width="90" height="8" fill="url(#rs_shimmer)"><animate attributeName="x" values="-40;680;680" keyTimes="0;0.45;1" dur="7.6s" begin="2.8s" repeatCount="indefinite"/></rect></g>
+    <g clip-path="url(#rs_b3)"><rect x="-40" y="166" width="90" height="8" fill="url(#rs_shimmer)"><animate attributeName="x" values="-40;680;680" keyTimes="0;0.55;1" dur="4.8s" begin="2.2s" repeatCount="indefinite"/></rect></g>
 
     <!-- Floating Frosted Glass Pane II (Right 41% Lethal Forecast & Mimic Aura) -->
     <rect x="698" y="48" width="482" height="132" rx="12" fill="#020108" fill-opacity="0.46"/>
-    <rect x="698" y="46" width="482" height="132" rx="12" fill="url(#rs_pane_glass)" stroke="url(#rs_rim)" stroke-width="1.05"/>
+    <g clip-path="url(#rs_p2)">
+      <rect x="698" y="46" width="482" height="132" fill="url(#rs_pane_glass)"/>
+      <g transform="skewX(-22)"><rect x="540" y="40" width="120" height="145" fill="url(#rs_shimmer)" opacity="0.22"><animate attributeName="x" values="540;1290;1290" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="9.0s" begin="1.8s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="698" y="46" width="482" height="132" rx="12" fill="none" stroke="url(#rs_rim)" stroke-width="1.05"/>
     <line x1="714" y1="46.8" x2="1060" y2="46.8" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.2"/>
-    <circle cx="722" cy="68" r="3.2" fill="#C6FF34"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" repeatCount="indefinite"/></circle>
+    <rect x="712" y="46" width="64" height="1.5" rx="0.7" fill="#C4B5FD" opacity="0.80"><animate attributeName="x" values="712;1102;712" dur="6.2s" begin="1.1s" repeatCount="indefinite"/></rect>
+    <circle cx="722" cy="68" r="3.2" fill="#C6FF34"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="722" cy="68" r="3.2" fill="none" stroke="#C6FF34" stroke-width="0.9"><animate attributeName="r" values="3.2;9;3.2" dur="2.1s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.75;0;0.75" dur="2.1s" repeatCount="indefinite"/></circle>
     <text x="732" y="72" class="r-body" font-size="13.5" fill="#EAD292">Lethal forecast</text>
     <text x="1160" y="72" text-anchor="end" class="r-mono" font-size="11.2" fill="#C4B5FD">Standard rotation: {ttk_std} turns</text>
     <text x="716" y="109" class="r-num" font-size="31" fill="#F4F2EA">{ttk_opt} <tspan class="r-it" font-size="15" fill="#C6FF34">optimal turns to shatter</tspan></text>

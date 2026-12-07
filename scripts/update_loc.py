@@ -655,6 +655,7 @@ def build_loc_svg(data: dict) -> str:
       <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="loc_clip"><rect x="0" y="0" width="1200" height="456" rx="14"/></clipPath>
+    <clipPath id="loc_pane_clip"><rect x="28" y="68" width="1144" height="362" rx="11"/></clipPath>
     <clipPath id="loc_bar_clip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8"/></clipPath>
     <linearGradient id="loc_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F4EFE6" stop-opacity="0"/>
@@ -724,7 +725,14 @@ def build_loc_svg(data: dict) -> str:
     <line x1="36" y1="54" x2="1164" y2="54" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
 
     <rect x="28" y="68" width="1144" height="362" rx="11" fill="#06050F" fill-opacity="0.54" stroke="#C4B5FD" stroke-opacity="0.26" stroke-width="1"/>
+    <g clip-path="url(#loc_pane_clip)">
+      <g transform="skewX(-22)"><rect x="-180" y="60" width="170" height="380" fill="url(#loc_sheen)" opacity="0.24"><animate attributeName="x" values="-180;1380;1380" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="9.4s" repeatCount="indefinite"/></rect></g>
+    </g>
     <line x1="42" y1="68.8" x2="540" y2="68.8" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.1"/>
+    <rect x="40" y="68" width="90" height="1.6" rx="0.8" fill="#C6FF34" opacity="0.82"><animate attributeName="x" values="40;1066;40" dur="6.8s" repeatCount="indefinite"/></rect>
+    <circle cx="144" cy="416" r="1.7" fill="#C6FF34" opacity="0"><animate attributeName="cy" values="416;86" dur="7.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.78;0" dur="7.6s" repeatCount="indefinite"/></circle>
+    <circle cx="598" cy="418" r="1.6" fill="#C4B5FD" opacity="0"><animate attributeName="cy" values="418;84" dur="8.2s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.75;0" dur="8.2s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1018" cy="414" r="1.7" fill="#34D399" opacity="0"><animate attributeName="cy" values="414;88" dur="7.2s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.76;0" dur="7.2s" begin="1.1s" repeatCount="indefinite"/></circle>
 
     <text x="56" y="100" class="folio" font-size="14.5" fill="#C6FF34">Verified source lines (no blank lines or comments)</text>
     <text x="1144" y="100" text-anchor="end" class="folio" font-size="14.5" fill="#EAD292">Live verified codebase</text>
@@ -736,7 +744,7 @@ def build_loc_svg(data: dict) -> str:
     <g clip-path="url(#loc_bar_clip)">
       {bar_svg}
       <rect x="-220" y="{bar_y}" width="220" height="{bar_h}" fill="url(#loc_sheen)">
-        <animate attributeName="x" values="-220;1320" dur="6.5s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="-220;1320" dur="4.2s" repeatCount="indefinite"/>
       </rect>
     </g>
 
@@ -896,6 +904,12 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
       <stop offset="100%" stop-color="#04050A" stop-opacity="0.0"/>
     </linearGradient>
     <clipPath id="ag_clip"><rect x="0" y="0" width="1200" height="364" rx="14"/></clipPath>
+    <clipPath id="ag_pane_clip"><rect x="64" y="68" width="1102" height="248" rx="11"/></clipPath>
+    <linearGradient id="ag_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/>
+    </linearGradient>
     <style>
       @font-face {{
         font-family: 'Cinzel';
@@ -931,6 +945,10 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
     <line x1="36" y1="54" x2="1164" y2="54" stroke="#7F3AED" stroke-opacity="0.24" stroke-width="1"/>
 
     <rect x="64" y="68" width="1102" height="248" rx="11" fill="#06050F" fill-opacity="0.54" stroke="#C4B5FD" stroke-opacity="0.24" stroke-width="1"/>
+    <g clip-path="url(#ag_pane_clip)">
+      <g transform="skewX(-22)"><rect x="-140" y="62" width="160" height="262" fill="url(#ag_sheen)"><animate attributeName="x" values="-140;1320;1320" keyTimes="0;0.38;1" keySplines="0.4 0 0.2 1;0 0 1 1" calcMode="spline" dur="9.2s" repeatCount="indefinite"/></rect></g>
+    </g>
+    <rect x="76" y="68" width="84" height="1.6" rx="0.8" fill="#C4B5FD" opacity="0.82"><animate attributeName="x" values="76;1066;76" dur="6.4s" repeatCount="indefinite"/></rect>
 
     <text x="34" y="188" text-anchor="middle" transform="rotate(-90 34 188)" class="axis-title">CONTRIBUTIONS</text>
     <text x="624" y="340" text-anchor="middle" class="axis-title">DAYS</text>
@@ -940,6 +958,9 @@ def build_activity_graph_svg(daily_points: list[tuple[str, int]]) -> str:
 
     <path d="{area_d}" fill="url(#ag_area)"/>
     <path id="ag_curve_path" d="{line_d}" fill="none" stroke="url(#ag_line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="{line_d}" fill="none" stroke="#F4F2EA" stroke-opacity="0.82" stroke-width="2.2" stroke-dasharray="68 1240" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="1308" to="0" dur="4.8s" repeatCount="indefinite"/>
+    </path>
     <circle r="5" fill="#C6FF34" fill-opacity="0.38">
       <animateMotion dur="8.5s" repeatCount="indefinite" path="{line_d}"/>
     </circle>

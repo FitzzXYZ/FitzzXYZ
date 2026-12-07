@@ -16,7 +16,7 @@
     <stop offset="100%" stop-color="#F4F2EA" stop-opacity="0"/>
   </linearGradient>
   <!-- GLASS_BTN_END -->
-  </defs>
+  <linearGradient id="fx_pill_shn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.22"/><stop offset="100%" stop-color="#C6FF34" stop-opacity="0"/></linearGradient><clipPath id="fx_pill_clip"><rect x="0" y="0" width="176" height="36" rx="10"/></clipPath></defs>
   <rect x="0.5" y="0.5" width="175" height="35" rx="7.5" fill="#101512" stroke="#EAD292" stroke-opacity="0.48" stroke-width="1"/>
   <!-- GLASS_BTN_START --><rect x="1.5" y="1.5" width="173" height="18" rx="7" fill="url(#gbtn_top)"/><!-- GLASS_BTN_END -->
   <line x1="38" y1="7" x2="38" y2="29" stroke="#EAD292" stroke-opacity="0.22" stroke-width="1"/>
@@ -25,4 +25,5 @@
         <polygon points="20,16.5 22.5,19 20,21.5 17.5,19" fill="#EAD292"/>
   <text x="48" y="16" class="b-title">I. West Coffer</text>
   <text x="48" y="29" class="b-sub" fill="#EAD292">Appraise (99% seal)</text>
+<!-- MOTION_FX_V4 --><g clip-path="url(#fx_pill_clip)" pointer-events="none"><g transform="skewX(-22)"><rect x="-55" y="-2" width="42" height="40" fill="url(#fx_pill_shn)"><animate attributeName="x" values="-55;221;221" keyTimes="0;0.42;1" dur="5.6s" repeatCount="indefinite"/></rect></g></g>
 </svg>
