@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/FitzzXYZ">
-    <img src="./assets/hero-banner-obsidian.svg" alt="FitzzXYZ — First-Class Mage &amp; Full-Stack Arcanist (Obsidian × Astral Violet × Viridian Lime Glass)" width="100%" />
+    <img src="./assets/hero-banner-stage.svg" alt="FitzzXYZ — First-Class Mage &amp; Full-Stack Arcanist (Obsidian × Astral Violet × Viridian Lime Glass)" width="100%" />
   </a>
 </p>
 
@@ -23,6 +23,10 @@
   </a>
 </p>
 
+<p>
+  <img src="./assets/frieren-desktop-banner-glass.svg" alt="FitzzXYZ Aureole Twilight Glass Desktop — Live System Identity &amp; Acoustic Resonance" width="100%" />
+</p>
+
 <!-- ====================================================================== -->
 <!-- ACT II · ARCANIST IDENTITY, UNIFIED STACK & FOUR LAWS CODEX            -->
 <!-- ====================================================================== -->
@@ -33,7 +37,7 @@
 
 <p>
   <a href="https://github.com/FitzzXYZ">
-    <img src="./assets/frieren-about-bento.svg" alt="FitzzXYZ Identity Bento — Full-Stack Builder, UI/UX Craft, Enterprise APIs &amp; Automation" width="100%" />
+    <img src="./assets/frieren-about-bento-glass.svg" alt="FitzzXYZ Identity Bento — Full-Stack Builder, UI/UX Craft, Enterprise APIs &amp; Plate I Übel Forest Gaze" width="100%" />
   </a>
 </p>
 
@@ -77,7 +81,7 @@
 
 <p>
   <a href="https://github.com/FitzzXYZ?tab=repositories">
-    <img src="./assets/ubel-case-studies-1-glass.svg" alt="Flagship Systems Case Studies Volume I &amp; Full-Frame Plate VI Dark Velvet Übel" width="100%" />
+    <img src="./assets/ubel-case-studies-1-v2.svg" alt="Flagship Systems Case Studies Volume I &amp; Full-Frame Plate VI Nocturne Übel" width="100%" />
   </a>
 </p>
 
@@ -183,11 +187,39 @@
 </p>
 
 <!-- ====================================================================== -->
-<!-- ACT V · CALM HIGHLIGHT CINEMA, ARCHIVE DRAWERS & AUREOLE EPILOGUE      -->
+<!-- ACT V · WORKBENCH, MONOGRAPH, VIOLET ANTHOLOGY, 8 REELS & AUREOLE      -->
 <!-- ====================================================================== -->
 
 <p>
-  <img src="./assets/sec-05-cinema.svg" alt="04 — Calm Highlight Cinema &amp; Extended Grimoire Archive" width="100%" />
+  <img src="./assets/sec-05-cinema.svg" alt="04 — Grimoire Cinema, Monograph Plates &amp; Violet Glass Anthology" width="100%" />
+</p>
+
+<p>
+  <a href="https://github.com/FitzzXYZ">
+    <img src="./assets/ubel-workbench-pipeline-v2.svg" alt="First-Class Arcanist Workbench &amp; Delivery Pipeline with Plate X Golden Halberd Übel" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
+    <img src="./assets/ubel-monograph-gallery-glass.svg" alt="Übel Visual Monograph Collection — Plates XI Ruins Bridge &amp; XII Aureole Road" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
+    <img src="./assets/ubel-guild-dispatch-glass.svg" alt="Äußerst Continental Guild Dispatch &amp; Plate XIII Obsidian Repose Übel" width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/FitzzXYZ">
+    <img src="./assets/ubel-violet-resonance-glass.svg" alt="Dark Violet Resonance Anthology — Plates XVIII to XXI Uncropped Übel Frosted Glass" width="100%" />
+  </a>
+</p>
+
+<p>
+  <img src="./assets/frieren-ost-player.svg" alt="Evan Call OST Grimoire Player — Zoltraak, Frieren the Slayer &amp; Time Flows Ever Onward" width="100%" />
 </p>
 
 <table>
@@ -201,17 +233,6 @@
       <img src="./assets/ubel-calm-halo.gif" alt="Übel — Tranquil Mana Halo &amp; Poise" width="100%" />
     </td>
   </tr>
-</table>
-
-<details>
-<summary><strong>Open Extended Grimoire Cinema — 6 More Animated Scenes, Lore Plates &amp; Theme OST Player</strong></summary>
-<br/>
-
-<p>
-  <img src="./assets/frieren-ost-player.svg" alt="Evan Call OST Grimoire Player — Zoltraak, Frieren the Slayer &amp; Time Flows Ever Onward" width="100%" />
-</p>
-
-<table>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="./assets/lore-panel-1.svg" alt="REEL I · REELSEIDEN VERDANT FOREST" width="100%" />
@@ -244,33 +265,9 @@
   </tr>
 </table>
 
-</details>
-
 <details>
-<summary><strong>Open Arcanist Compendium — Workbench Pipeline, Monograph Plates, Guild Dispatch &amp; RPG Sheets</strong></summary>
+<summary><strong>Open First-Class Exam Compendium — Boss HUD, Exam Seal, Adventurer Sheet, Relics, Dashboard &amp; Journey Map</strong></summary>
 <br/>
-
-<p>
-  <a href="https://github.com/FitzzXYZ">
-    <img src="./assets/ubel-workbench-pipeline-glass.svg" alt="First-Class Arcanist Workbench &amp; Delivery Pipeline with Gothic Throne Übel" width="100%" />
-  </a>
-</p>
-
-<p>
-  <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
-    <img src="./assets/ubel-monograph-gallery-glass.svg" alt="Übel Full Monograph Collection with Archival Plates" width="100%" />
-  </a>
-</p>
-
-<p>
-  <a href="https://www.instagram.com/fitzz_xyz/" target="_blank">
-    <img src="./assets/ubel-guild-dispatch-glass.svg" alt="Äußerst Continental Guild Dispatch &amp; Obsidian Repose Übel" width="100%" />
-  </a>
-</p>
-
-<p>
-  <img src="./assets/frieren-desktop-banner.svg" alt="Aureole Frosted Desktop Wallpaper Stage" width="100%" />
-</p>
 
 <p>
   <a href="https://fitzzxyz.vercel.app/api/game?act=reelseiden">
