@@ -44,9 +44,9 @@
     <clipPath id="loc_clip"><rect x="0" y="0" width="1200" height="456" rx="14"/></clipPath>
     <clipPath id="loc_bar_clip"><rect x="56.0" y="186" width="1088.0" height="16" rx="8"/></clipPath>
     <linearGradient id="loc_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F4F2EA" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F4F2EA" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#F4F2EA" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#F4EFE6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F4EFE6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F4EFE6" stop-opacity="0"/>
     </linearGradient>
     <style>
       @font-face {
@@ -121,11 +121,11 @@
     <text x="1144" y="172" text-anchor="end" class="folio" font-size="14" fill="#C6FF34">Auto-synced on every commit &amp; 15-min CI</text>
 
     <g clip-path="url(#loc_bar_clip)">
-      <rect x="56.00" y="186" width="542.42" height="16" fill="#9D6BFF"/>
-      <rect x="597.82" y="186" width="223.64" height="16" fill="#C6FF34"/>
+      <rect x="56.00" y="186" width="542.42" height="16" fill="#7DA8E6"/>
+      <rect x="597.82" y="186" width="223.64" height="16" fill="#9CC084"/>
       <rect x="820.86" y="186" width="111.58" height="16" fill="#8E96C8"/>
-      <rect x="931.84" y="186" width="57.18" height="16" fill="#EAD292"/>
-      <rect x="988.42" y="186" width="50.65" height="16" fill="#9D6BFF"/>
+      <rect x="931.84" y="186" width="57.18" height="16" fill="#E5C068"/>
+      <rect x="988.42" y="186" width="50.65" height="16" fill="#B399EE"/>
       <rect x="1038.46" y="186" width="40.86" height="16" fill="#6EA8A6"/>
       <rect x="1078.72" y="186" width="38.68" height="16" fill="#6BB5C9"/>
       <rect x="1116.80" y="186" width="10.39" height="16" fill="#C98D6B"/>
@@ -139,45 +139,45 @@
 
     <line x1="598" y1="224" x2="598" y2="392" stroke="#7F3AED" stroke-opacity="0.22" stroke-width="1"/>
     
-      <circle cx="64" cy="237" r="6" fill="#9D6BFF"/>
-      <text x="84" y="242" class="sans-bold" font-size="16" fill="#F4F2EA">TypeScript</text>
-      <text x="562" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">66.862 baris  ·  <tspan fill="#9D6BFF" font-weight="600">49.8%</tspan></text>
+      <circle cx="64" cy="237" r="6" fill="#7DA8E6"/>
+      <text x="84" y="242" class="sans-bold" font-size="16" fill="#F4EFE6">TypeScript</text>
+      <text x="562" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">66.862 baris  ·  <tspan fill="#7DA8E6" font-weight="600">49.8%</tspan></text>
 
-      <circle cx="638" cy="237" r="6" fill="#C6FF34"/>
-      <text x="658" y="242" class="sans-bold" font-size="16" fill="#F4F2EA">JSX</text>
-      <text x="1144" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">27.535 baris  ·  <tspan fill="#C6FF34" font-weight="600">20.5%</tspan></text>
+      <circle cx="638" cy="237" r="6" fill="#9CC084"/>
+      <text x="658" y="242" class="sans-bold" font-size="16" fill="#F4EFE6">JSX</text>
+      <text x="1144" y="242" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">27.535 baris  ·  <tspan fill="#9CC084" font-weight="600">20.5%</tspan></text>
 
       <circle cx="64" cy="273" r="6" fill="#8E96C8"/>
-      <text x="84" y="278" class="sans-bold" font-size="16" fill="#F4F2EA">PHP</text>
-      <text x="562" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">13.628 baris  ·  <tspan fill="#8E96C8" font-weight="600">10.2%</tspan></text>
+      <text x="84" y="278" class="sans-bold" font-size="16" fill="#F4EFE6">PHP</text>
+      <text x="562" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">13.628 baris  ·  <tspan fill="#8E96C8" font-weight="600">10.2%</tspan></text>
 
-      <circle cx="638" cy="273" r="6" fill="#EAD292"/>
-      <text x="658" y="278" class="sans-bold" font-size="16" fill="#F4F2EA">JavaScript</text>
-      <text x="1144" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">6.915 baris  ·  <tspan fill="#EAD292" font-weight="600">5.2%</tspan></text>
+      <circle cx="638" cy="273" r="6" fill="#E5C068"/>
+      <text x="658" y="278" class="sans-bold" font-size="16" fill="#F4EFE6">JavaScript</text>
+      <text x="1144" y="278" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">6.915 baris  ·  <tspan fill="#E5C068" font-weight="600">5.2%</tspan></text>
 
-      <circle cx="64" cy="309" r="6" fill="#9D6BFF"/>
-      <text x="84" y="314" class="sans-bold" font-size="16" fill="#F4F2EA">CSS</text>
-      <text x="562" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">6.106 baris  ·  <tspan fill="#9D6BFF" font-weight="600">4.6%</tspan></text>
+      <circle cx="64" cy="309" r="6" fill="#B399EE"/>
+      <text x="84" y="314" class="sans-bold" font-size="16" fill="#F4EFE6">CSS</text>
+      <text x="562" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">6.106 baris  ·  <tspan fill="#B399EE" font-weight="600">4.6%</tspan></text>
 
       <circle cx="638" cy="309" r="6" fill="#6EA8A6"/>
-      <text x="658" y="314" class="sans-bold" font-size="16" fill="#F4F2EA">Python</text>
-      <text x="1144" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">4.952 baris  ·  <tspan fill="#6EA8A6" font-weight="600">3.7%</tspan></text>
+      <text x="658" y="314" class="sans-bold" font-size="16" fill="#F4EFE6">Python</text>
+      <text x="1144" y="314" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">4.952 baris  ·  <tspan fill="#6EA8A6" font-weight="600">3.7%</tspan></text>
 
       <circle cx="64" cy="345" r="6" fill="#6BB5C9"/>
-      <text x="84" y="350" class="sans-bold" font-size="16" fill="#F4F2EA">Go</text>
-      <text x="562" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">4.664 baris  ·  <tspan fill="#6BB5C9" font-weight="600">3.5%</tspan></text>
+      <text x="84" y="350" class="sans-bold" font-size="16" fill="#F4EFE6">Go</text>
+      <text x="562" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">4.664 baris  ·  <tspan fill="#6BB5C9" font-weight="600">3.5%</tspan></text>
 
       <circle cx="638" cy="345" r="6" fill="#C98D6B"/>
-      <text x="658" y="350" class="sans-bold" font-size="16" fill="#F4F2EA">Rust</text>
-      <text x="1144" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">1.165 baris  ·  <tspan fill="#C98D6B" font-weight="600">0.9%</tspan></text>
+      <text x="658" y="350" class="sans-bold" font-size="16" fill="#F4EFE6">Rust</text>
+      <text x="1144" y="350" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">1.165 baris  ·  <tspan fill="#C98D6B" font-weight="600">0.9%</tspan></text>
 
       <circle cx="64" cy="381" r="6" fill="#7EA876"/>
-      <text x="84" y="386" class="sans-bold" font-size="16" fill="#F4F2EA">Bourne Shell</text>
-      <text x="562" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">675 baris  ·  <tspan fill="#7EA876" font-weight="600">0.5%</tspan></text>
+      <text x="84" y="386" class="sans-bold" font-size="16" fill="#F4EFE6">Bourne Shell</text>
+      <text x="562" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">675 baris  ·  <tspan fill="#7EA876" font-weight="600">0.5%</tspan></text>
 
       <circle cx="638" cy="381" r="6" fill="#C96D68"/>
-      <text x="658" y="386" class="sans-bold" font-size="16" fill="#F4F2EA">Blade</text>
-      <text x="1144" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#D5CFE6">523 baris  ·  <tspan fill="#C96D68" font-weight="600">0.4%</tspan></text>
+      <text x="658" y="386" class="sans-bold" font-size="16" fill="#F4EFE6">Blade</text>
+      <text x="1144" y="386" text-anchor="end" class="mono-stat" font-size="15.5" fill="#C8C2B4">523 baris  ·  <tspan fill="#C96D68" font-weight="600">0.4%</tspan></text>
 
     <text x="56" y="414" class="folio" font-size="13.5" fill="#9E97B5">Dihitung dari repo milik sendiri &amp; kontribusi GitHub (termasuk private, tanpa fork), kode aktual tanpa baris kosong &amp; komentar.</text>
     <text x="1144" y="414" text-anchor="end" class="folio" font-size="13.5" fill="#EAD292">Diperbarui 07-12-2026</text>
