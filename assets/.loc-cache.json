@@ -34,6 +34,16 @@
       "lines": 4708,
       "source": "local"
     },
+    "fitzzxyz/project-3-sistem-manajemen-event-dan-registrasi-peserta-seminarworkshop": {
+      "files": 21,
+      "langs": {
+        "Python": 4889,
+        "SQL": 139
+      },
+      "lines": 5028,
+      "pushed_at": "2026-12-27T14:44:34Z",
+      "source": "github-public"
+    },
     "fitzzxyz/python-pixel-ascii-art-engine": {
       "files": 5,
       "langs": {
@@ -129,6 +139,6 @@
       "source": "local"
     }
   },
-  "updated_at": "2026-12-27T17:08:14+07:00",
+  "updated_at": "2026-12-27T23:56:31+07:00",
   "version": 1
 }
