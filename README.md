@@ -160,7 +160,7 @@
 
 <p>
   <a href="https://github.com/FitzzXYZ?tab=repositories">
-    <img src="./assets/frieren-total-loc.svg" alt="Total Kode yang Sudah Saya Tulis — 147.507 baris kode (702 file · 11 repo · 14 bahasa)" width="100%" />
+    <img src="./assets/frieren-total-loc.svg" alt="Total Kode yang Sudah Saya Tulis — 147.605 baris kode (702 file · 11 repo · 14 bahasa)" width="100%" />
   </a>
 </p>
 
